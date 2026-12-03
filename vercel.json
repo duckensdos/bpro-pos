@@ -2,6 +2,11 @@
   "trailingSlash": true,
   "redirects": [
     {
+      "source": "/fr/applications/kommand-whatsapp/",
+      "destination": "/logiciel-commande-whatsapp-haiti/",
+      "permanent": true
+    },
+    {
       "source": "/fr/biznis/famasi.html",
       "destination": "/logiciel-pharmacie-haiti/",
       "permanent": true

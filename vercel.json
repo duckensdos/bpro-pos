@@ -2,6 +2,61 @@
   "trailingSlash": true,
   "redirects": [
     {
+      "source": "/fr/applications/woocommerce/",
+      "destination": "/boutique-en-ligne-haiti/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/applications/aktif/",
+      "destination": "/logiciel-gestion-actifs-haiti/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/applications/pwoje/",
+      "destination": "/logiciel-gestion-projets-haiti/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/applications/crm/",
+      "destination": "/logiciel-crm-haiti/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/applications/livrezon/",
+      "destination": "/logiciel-livraison-haiti/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/applications/depans/",
+      "destination": "/logiciel-gestion-depenses-haiti/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/applications/lavant/",
+      "destination": "/logiciel-devis-haiti/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/applications/reparasyon/",
+      "destination": "/logiciel-gestion-reparations-haiti/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/applications/prezans/",
+      "destination": "/logiciel-pointage-employes-haiti/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/applications/founise/",
+      "destination": "/logiciel-achats-fournisseurs-haiti/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/applications/rapo/",
+      "destination": "/logiciel-rapports-ventes-haiti/",
+      "permanent": true
+    },
+    {
       "source": "/fr/applications/kommand-whatsapp/",
       "destination": "/logiciel-commande-whatsapp-haiti/",
       "permanent": true

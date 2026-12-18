@@ -1437,4 +1437,8 @@
 <url><loc>https://www.pointofsales.fr/fr/applications/tablo-bo/</loc></url>
   <url><loc>https://www.pointofsales.fr/konpare/quickbooks-vs-bpro-pos/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.pointofsales.fr/fr/comparer/quickbooks-vs-bpro-pos/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.pointofsales.fr/konpare/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.pointofsales.fr/fr/comparer/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.pointofsales.fr/konpare/odoo-vs-bpro-pos/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.pointofsales.fr/fr/comparer/odoo-vs-bpro-pos/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>

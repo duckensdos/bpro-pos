@@ -691,3 +691,17 @@ footer .brand p{font-size:14px;margin-top:14px;max-width:280px;color:#94a3b8}
  .qb-t tbody tr:last-child th{border-bottom:1px solid var(--line)}
 }
 /* qb-compare end */
+/* compare-hub start */
+.ch-cards{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:36px}
+.ch-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:6px;text-align:left}
+.ch-card h3{font-size:17px}
+.ch-card p{font-size:14px;color:var(--ink-3)}
+.ch-card .ch-go{margin-top:auto;padding-top:8px;font-weight:700;font-size:14px;color:var(--green-d)}
+.ch-card .ch-soon{margin-top:auto;padding-top:8px;font-size:13px;color:var(--ink-3)}
+a.ch-card{border:2px solid var(--green)}
+a.ch-card:hover{transform:translateY(-2px)}
+.ch-t tbody th{width:13%}.ch-t td{width:auto}.ch-t td:nth-of-type(1){width:18%}.ch-t td:nth-of-type(2){width:27%}.ch-t td.qb-col-us{color:var(--ink)}
+.ch-t td a{color:var(--green-d);font-weight:700}
+@media (max-width:1000px){.ch-cards{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:560px){.ch-cards{grid-template-columns:repeat(2,1fr)}}
+/* compare-hub end */

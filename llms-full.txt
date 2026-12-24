@@ -1,0 +1,998 @@
+# BPRO POS: full feature list
+
+> Source: https://www.pointofsales.fr/fonksyonalite/ and https://www.pointofsales.fr/aplikasyon/ (updated 2026-12-24). Each line gives the French name, then the Haitian Creole name. Some apps depend on the plan and the business type.
+
+308 features in 25 groups.
+
+## Vendez plus vite à la caisse / Vann pi vit nan kès la (44)
+- Caisse sur ordinateur / Kès sou òdinatè
+- Caisse sur tablette et iPad / Kès sou tablèt ak iPad
+- Caisse sur téléphone / Kès sou telefòn
+- Recherche rapide des produits / Rechèch rapid pwodwi
+- Scanner de code-barres / Eskanè barcode
+- Raccourcis clavier / Rakousi klavye
+- Client de passage par défaut / Kliyan de pasaj otomatik
+- Ajout rapide d'un client / Ajoute yon kliyan rapid
+- Paiement en espèces / Peman kach
+- Calcul de la monnaie à rendre / Kalkil monnen pou remèt
+- Paiement par carte / Peman ak kat
+- Paiements multiples sur une vente / Plizyè peman sou yon sèl vant
+- Vente à crédit / Vant a kredi
+- Remise sur un produit / Rabè sou yon pwodwi
+- Remise sur toute la vente / Rabè sou tout vant lan
+- Frais de livraison / Frè livrezon
+- Taxes et groupes de taxes / Taks ak gwoup taks
+- Mode sans taxes / Mòd san taks
+- Vente en attente, à reprendre plus tard / Mete yon vant an atant, reprann li pita
+- Devis / Devi
+- Commandes clients / Kòmand kliyan
+- Factures / Fakti
+- Reçus / Resi
+- Modèles de facture à votre nom et votre logo / Modèl fakti ak non ak logo biznis ou
+- Numérotation des factures / Nimewotasyon fakti
+- Nombre de copies de facture / Kantite kopi fakti
+- Impression directe du reçu / Enprime resi a dirèkteman
+- Retours et remboursements / Retou ak ranbousman
+- Garanties sur les produits / Garanti sou pwodwi
+- Commissions des vendeurs / Komisyon vandè
+- Écran client qui montre le total / Ekran kliyan ki montre total la
+- Caisse double écran Android / Kès Android ak de ekran
+- Afficheur de prix LED / Ekran pri LED
+- Ouverture de caisse / Louvri kès
+- Fermeture de caisse / Fèmen kès
+- Prix de groupe (par 3, par 6) avec lot automatique / Pri pa gwoup (pa 3, pa 6) ak lo otomatik
+- Brouillons de vente / Bouyon vant
+- QR MonCash / NatCash et montant exact sur l'écran client / QR MonCash / NatCash ak kantite egzak la sou ekran kliyan an
+- Devis et factures en PDF, avec lien pour le client / Devi ak fakti an PDF, ak lyen pou kliyan an
+- Reçus 58 mm et 80 mm / Resi 58 mm ak 80 mm
+- Rendez-vous / Randevou
+- Factures récurrentes / Fakti ki repete
+- Rapport de caisse de la journée / Rapò kès jounen an
+- Suivi des livraisons / Swiv livrezon
+
+## Ne perdez jamais une vente, même sans internet / Pa janm pèdi yon vant, menm san entènèt (9)
+- Vente hors ligne / Vann san entènèt
+- Produits et clients disponibles hors ligne / Pwodwi ak kliyan disponib san entènèt
+- Synchronisation automatique au retour d'internet / Tout bagay mete ajou poukont yo lè entènèt la tounen
+- Une vente envoyée deux fois n'est comptée qu'une fois / Yon vant ki voye de fwa konte yon sèl fwa
+- Code PIN pour chaque employé / Kòd PIN pou chak anplwaye
+- Liste des appareils connectés / Lis aparèy ki konekte
+- Retrait d'un appareil perdu / Retire yon aparèy ki pèdi
+- Application Android / Aplikasyon Android
+- Installation sur l'écran d'accueil du téléphone / Enstale l sou ekran telefòn ou
+
+## Restaurant et bar / Restoran ak ba (9)
+- Gestion des tables / Jesyon tab
+- Serveurs / Sèvè
+- Écran cuisine / Ekran kwizin
+- Commandes envoyées à la cuisine / Kòmand voye nan kwizin
+- Suppléments et options sur les plats / Sipleman ak opsyon sou plat yo
+- Sur place, à emporter, livraison / Sou plas, pou pote ale, livrezon
+- Menu en ligne avec code QR / Meni sou entènèt ak QR code
+- Rapport par table / Rapò pa tab
+- Rapport par serveur / Rapò pa sèvè
+
+## Salon de beauté et barbershop / Salon bote ak barbershop (5)
+- Vente liée au coiffeur / Chak vant sou non kwafè a
+- Disponibilité des coiffeurs / Disponiblite kwafè yo
+- Pause et reprise du coiffeur / Poz ak reprann pou kwafè a
+- Rendez-vous / Randevou
+- Rapport par coiffeur / Rapò pa kwafè
+
+## Gym / Gym (8)
+- Membres / Manm
+- Forfaits et abonnements / Fòfè ak abònman
+- Cours / Kou
+- Entrée des membres par téléphone (NFC) / Antre manm yo ak telefòn (NFC)
+- Présences / Prezans
+- Carte de membre / Kat manm
+- Programme alimentaire du membre / Pwogram manje manm nan
+- Tableau de bord du gym / Tablo bò gym nan
+
+## Hôtel / Otèl (6)
+- Chambres / Chanm
+- Réservations / Rezèvasyon
+- Chambres indisponibles / Chanm ki pa disponib
+- Extras et services / Ekstra ak sèvis
+- Coupons de réduction / Koupon rabè
+- Rapport de l'hôtel / Rapò otèl la
+
+## Garage et réparation / Garaj ak reparasyon (5)
+- Fiches de réparation / Fich reparasyon
+- Statuts de réparation / Estati reparasyon
+- Modèles d'appareils / Modèl aparèy
+- Suivi de la réparation par le client / Kliyan an ka swiv reparasyon an
+- Tableau de bord des réparations / Tablo bò reparasyon
+
+## Bric-à-brac (prêt sur gage) / Brikabrak (prè sou gaj) (4)
+- Prêts sur gage / Prè sou gaj
+- Taux d'intérêt / To enterè
+- Photo de l'objet / Foto objè a
+- Suivi des remboursements / Swiv ranbousman yo
+
+## Sabotay / Sabotay (4)
+- Membres / Manm
+- Cotisations / Kotizasyon
+- Retraits / Retrè
+- Suivi de chaque membre / Swiv chak manm
+
+## Transferts d'argent à la caisse / Transfè lajan nan kès la (16)
+- Transferts Zelle / Transfè Zelle
+- Transferts MonCash / Transfè MonCash
+- Transferts NatCash / Transfè NatCash
+- Dépôt, retrait, transfert et recharge / Depo, retrè, transfè ak rechaj
+- Grilles de frais par service / Griy frè pou chak sèvis
+- Commission tapée par le caissier / Komisyon kesye a tape
+- Tableau des commissions / Tablo komisyon
+- Taux du dollar / To dola a
+- Lecture d'une capture d'écran pour remplir le formulaire / Li yon kapti ekran pou ranpli fòm nan
+- Photo de preuve / Foto prèv
+- Reçu du transfert / Resi transfè a
+- Solde de chaque compte MonCash / NatCash / Balans chak kont MonCash / NatCash
+- Livret des transactions / Livrè tranzaksyon
+- Historique avec filtres et export Excel / Istwa ak filtè ak ekspò Excel
+- Annulation d'un transfert avec la raison / Anile yon transfè ak rezon an
+- Tableau de bord des transferts / Tablo bò transfè yo
+
+## Sòl (tour à tour) / Sòl (8)
+- Groupes de sòl / Gwoup sòl
+- Montant par main, par jour, semaine ou mois / Kòb pa men, pa jou, semèn oswa mwa
+- Ordre des tours fixé ou tiré au sort / Lòd tou yo fikse oswa tire osò
+- Encaissement d'un ou plusieurs tours / Ranmase kòb youn oswa plizyè tou
+- Liste des retards / Lis moun ki an reta
+- Paiement du pot à la main du tour / Bay moun ki nan tou pa l la kòb la
+- Frais du gérant / Frè responsab la
+- Reçus 80 mm et WhatsApp / Resi 80 mm ak WhatsApp
+
+## Expédition (colis, boîtes, barils) / Ekspedisyon (koli, bwat, barik) (16)
+- Envois par bateau, avion ou route / Anvwa pa bato, avyon oswa wout
+- Tarifs par pièce, poids ou volume / Pri pa pyès, pwa oswa volim
+- Assurance et frais de ramassage ou de livraison / Asirans ak frè ranmasaj oswa livrezon
+- Paiement à l'envoi ou à l'arrivée / Peye lè w voye oswa lè koli a rive
+- Code de suivi pour le client / Kòd pou kliyan an swiv koli li
+- Page de suivi avec chaque étape et sa date / Paj swivi ak chak etap ak dat li
+- 13 statuts à modifier / 13 estati ou ka chanje
+- Étiquettes 4×6 avec code-barres et QR / Etikèt 4×6 ak barcode ak QR
+- Bordereau A4 et déclaration du contenu / Bòdwo A4 ak deklarasyon sa ki nan koli a
+- Conteneurs et manifestes / Kontenè ak manifès
+- Agences de départ et d'arrivée / Ajans depa ak ajans arive
+- Ramassages chez le client / Ranmasaj lakay kliyan an
+- Écran du chauffeur sur téléphone / Ekran chofè a sou telefòn
+- Demande de ramassage en ligne / Mande ranmasaj sou entènèt
+- Messages WhatsApp à chaque statut / Mesaj WhatsApp pou chak estati
+- Rapports des envois / Rapò anvwa yo
+
+## Location de voitures / Lokasyon machin (11)
+- Flotte de véhicules avec photos / Lis machin yo ak foto
+- Prix par jour, semaine et mois / Pri pa jou, semèn ak mwa
+- Planning sans double réservation / Planin san de rezèvasyon sou menm machin
+- Contrat A4 avec signatures / Kontra A4 ak siyati
+- Permis et pièce d'identité du client / Lisans ak pyès idantite kliyan an
+- Départ et retour : km, carburant, dégâts, photos / Depa ak retou: km, gaz, domaj, foto
+- Frais de km en plus, de carburant et de retard / Frè km anplis, gaz ak reta
+- Cautions gardées à part des ventes / Kosyon ki rete apa de lavant
+- Options : chauffeur, siège enfant, GPS / Opsyon: chofè, chèz timoun, GPS
+- Rappels d'assurance, d'inspection et de vidange / Rapèl asirans, enspeksyon ak chanjman lwil
+- Rapports par voiture / Rapò pa machin
+
+## Pressing et blanchisserie / Dray klin ak lavandri (7)
+- Date « Prêt le » à la caisse / Dat rad yo ap pare, nan kès la
+- Commandes urgentes / Kòmand ijan
+- Ticket et QR sur la facture / Tikè ak QR sou fakti a
+- Tableau de l'atelier sur iPad / Tablo atelye a sou iPad
+- Suivi par le client avec le QR / Kliyan an swiv ak QR la
+- Étiquettes par pièce / Etikèt pou chak pyès
+- Message WhatsApp quand c'est prêt / Mesaj WhatsApp lè rad yo pare
+
+## Démarrage rapide pour 19 types d'entreprises / Demaraj rapid pou 19 tip biznis (19)
+- Boutique / vêtements et chaussures / Boutik / rad ak soulye
+- Supermarché / mini-market / Supèmache / mini-market
+- Restaurant / bar / Restoran / ba
+- Pâtisserie / boulangerie / Patisri / boulanjri
+- Barbershop / salon de beauté / Barbershop / salon bote
+- Gym / Gym
+- Hôtel / Otèl
+- Multi-services / Miltisèvis
+- Quincaillerie / Quincaillerie
+- Dépôt / distributeur / Depo / distribitè
+- Pharmacie / Famasi
+- Pièces auto / moto / Pyès oto / moto
+- Garage / atelier de réparation / Garaj / atelye reparasyon
+- Réparation téléphone / électronique / Reparasyon telefòn / elektwonik
+- Fabrication / atelier de production / Fabrikasyon / atelye pwodiksyon
+- Clinique / cabinet médical / Klinik / kabinè medikal
+- Location de voitures / Lokasyon machin
+- Entreprise d'envoi (colis, barils) / Biznis anvwa (koli, barik)
+- Pressing / blanchisserie / Dray klin / lavandri
+
+## Gardez le contrôle de votre stock / Kenbe kontwòl stock ou (22)
+- Produits simples / Pwodwi senp
+- Produits avec variantes (taille, couleur…) / Pwodwi ak varyant (gwosè, koulè…)
+- Modèles de variantes / Modèl varyant
+- Catégories et sous-catégories / Kategori ak sou-kategori
+- Marques / Mak
+- Unités (pièce, kg, litre…) / Inite (pyès, kg, lit…)
+- Sous-unités (paquet de 6, caisse de 24) / Sou-inite (pake 6, kès 24)
+- Prix d'achat et prix de vente / Pri acha ak pri vant
+- Prix de gros et groupes de prix / Pri an gwo ak gwoup pri
+- Photos des produits / Foto pwodwi
+- Étiquettes et codes-barres / Etikèt ak barcode
+- Lots / Lo
+- Dates d'expiration / Dat ekspirasyon
+- Retrait du stock expiré / Retire stock ki ekspire
+- Stock d'ouverture / Stock depa
+- Ajustements de stock / Ajisteman stock
+- Alertes de rupture de stock / Alèt lè yon pwodwi prèske fini
+- Plusieurs magasins / Plizyè magazen
+- Transferts de stock entre magasins / Transfè stock ant magazen yo
+- Import de produits depuis un fichier / Enpòte pwodwi depi yon fichye
+- Import et export des prix / Enpòte ak ekspòte pri
+- Import des ventes passées / Enpòte ansyen vant yo
+
+## Achats et fournisseurs / Acha ak founisè (8)
+- Fournisseurs / Founisè
+- Demandes d'achat / Demann acha
+- Bons de commande / Bon kòmand
+- Achats / Acha
+- Paiements aux fournisseurs / Peman bay founisè
+- Ce que vous devez à chaque fournisseur / Sa ou dwe chak founisè
+- Retours aux fournisseurs / Retou bay founisè
+- Import des produits d'un achat / Enpòte pwodwi yon acha
+
+## Sachez où va votre argent / Konnen kote lajan ou pase (14)
+- Comptes de paiement : caisse, banque, MonCash / Kont peman: kès, labank, MonCash
+- Dépôts / Depo
+- Transferts entre comptes / Transfè ant kont yo
+- Dépenses / Depans
+- Catégories de dépenses / Kategori depans
+- Import des dépenses / Enpòte depans
+- Plusieurs devises (gourdes, dollars) / Plizyè lajan (goud, dola)
+- Plan comptable / Plan kontab
+- Écritures comptables / Ekriti kontab
+- Budget / Bidjè
+- Bilan / Bilan
+- Balance / Balans
+- Flux de trésorerie / Mouvman lajan (cash flow)
+- Rapport des comptes de paiement / Rapò kont peman yo
+
+## Rapports / Rapò (18)
+- Tableau de bord du jour / Tablo bò jounen an
+- Tableau de bord personnalisé / Tablo bò pèsonalize
+- Rapport des ventes / Rapò lavant
+- Rapport des achats / Rapò acha
+- Ventes par produit / Lavant pa pwodwi
+- Achats par produit / Acha pa pwodwi
+- Rapport du stock / Rapò stock
+- Rapport des lots / Rapò lo
+- Rapport des produits qui expirent / Rapò pwodwi k ap ekspire
+- Rapport des ajustements de stock / Rapò ajisteman stock
+- Rapport des bénéfices et pertes / Rapò pwofi ak pèt
+- Rapport des taxes / Rapò taks
+- Rapport des dépenses / Rapò depans
+- Rapport de caisse / Rapò kès
+- Rapport par vendeur / Rapò pa vandè
+- Paiements des clients / Peman kliyan
+- Paiements aux fournisseurs / Peman bay founisè
+- Journal d'activité / Jounal aktivite
+
+## Gérez votre équipe / Jere ekip ou (19)
+- Utilisateurs / Itilizatè
+- Rôles et droits d'accès / Wòl ak dwa aksè
+- Accès limité à un magasin / Aksè limite a yon sèl magazen
+- Fiches employés / Fich anplwaye
+- Cartes d'identité du personnel / Kat idantite anplwaye
+- Pointage arrivée et départ / Pwentaj antre ak soti
+- Présences / Prezans
+- Horaires de travail / Orè travay
+- Congés et types de congés / Konje ak tip konje
+- Jours fériés / Jou ferye
+- Paie / Pewòl
+- Primes et retenues / Prim ak retni
+- Objectifs de vente / Objektif lavant
+- Attestation de travail / Atestasyon travay
+- Messages internes / Mesaj anndan ekip la
+- Rappels / Rapèl
+- Liste de tâches / Lis travay
+- Partage de documents / Pataje dokiman
+- Base de connaissances / Baz konesans
+
+## Gardez vos clients et faites-les revenir / Kenbe kliyan ou epi fè yo tounen (15)
+- Fiche client / Fich kliyan
+- Groupes de clients / Gwoup kliyan
+- Ce que chaque client vous doit / Sa chak kliyan dwe ou
+- CRM / CRM
+- Prospects et opportunités / Prospè ak opòtinite
+- Tableau du pipeline / Tablo pipeline
+- Import de contacts avec l'IA / Enpòte kontak ak AI
+- Codes promo / Kòd pwomo
+- Catalogue en ligne / Katalòg sou entènèt
+- Commandes depuis le catalogue / Kòmand depi katalòg la
+- Codes QR / QR code
+- Paiement du client par téléphone avec code QR / Kliyan peye ak telefòn li ak QR code
+- Boîte de réception WhatsApp / Bwat mesaj WhatsApp
+- Envoi de facture par WhatsApp / Voye fakti sou WhatsApp
+- Modèles d'e-mails et de SMS / Modèl imèl ak SMS
+
+## Plus d'outils pour votre entreprise / Plis zouti pou biznis ou (18)
+- Projets / Pwojè
+- Tâches et commentaires / Travay ak kòmantè
+- Tableau kanban / Tablo kanban
+- Temps passé sur chaque projet / Tan pase sou chak pwojè
+- Factures de projet / Fakti pwojè
+- Fabrication : recettes / Fabrikasyon: resèt
+- Fabrication : production / Fabrikasyon: pwodiksyon
+- Gestion des équipements / Jesyon ekipman
+- Attribution des équipements aux employés / Bay anplwaye ekipman
+- Entretien des équipements / Antretyen ekipman
+- Signature électronique / Siyati elektwonik
+- Envoi du document à signer par WhatsApp / Voye dokiman pou siyen sou WhatsApp
+- Formulaires et questionnaires / Fòmilè ak kesyonè
+- Tableurs / Tablo kalkil (tableur)
+- Documents (éditeur de texte) / Dokiman (editè tèks)
+- Documents et notes sur chaque fiche / Dokiman ak nòt sou chak fich
+- Calendrier / Kalandriye
+- Notifications / Notifikasyon
+
+## Travaillez plus vite avec l'IA / Travay pi vit ak AI (6)
+- Assistant IA / Asistan AI
+- Une photo devient vos produits / Yon foto tounen pwodwi ou
+- Un texte devient vos produits / Yon tèks tounen pwodwi ou
+- Demander à l'IA / Mande AI a
+- Créer pour moi / Kreye pou mwen
+- Configuration de votre entreprise avec l'IA / Konfigire biznis ou ak AI
+
+## Démarrez aujourd'hui / Kòmanse jodi a (11)
+- Inscription en ligne / Enskripsyon sou entènèt
+- Inscription en 3 étapes : compte, type d'entreprise, paiement / Enskripsyon an 3 etap: kont, tip biznis, peman
+- Paiement par carte / Peman ak kat
+- Paiement par MonCash / Peman ak MonCash
+- Paiement par NatCash / Peman ak NatCash
+- Code d'activation / Kòd aktivasyon
+- Connexion avec Google / Konekte ak Google
+- Adresse web pour votre entreprise / Adrès entènèt pou biznis ou
+- Manuel en créole / Manyèl an Kreyòl
+- Tutoriels vidéo / Tutoryèl videyo
+- Sauvegarde de vos données / Sove done ou yo (backup)
+
+## Matériel disponible / Materyèl disponib (6)
+- Kit POS Fixe 15,6" / Kit POS Fixe 15,6"
+- Imprimante de reçus intégrée / Printer resi entegre
+- Écran client / Ekran kliyan
+- Kits complets de 250 $ à 500 $ / Kit konplè ant 250 $ ak 500 $
+- Tiroir-caisse / Tiwa kès
+- Scanner de code-barres / Eskanè barcode
+
+# Apps, one by one
+
+## Aktif / Gestion des actifs
+Page: https://www.pointofsales.fr/aplikasyon/aktif/
+Konnen kiyès ki gen ekipman biznis la. Òdinatè, telefòn, machin, zouti: bay yo, swiv yo, reprann yo.
+Sachez qui a le matériel de l'entreprise. Ordinateurs, téléphones, véhicules, outils : attribuez, suivez, récupérez.
+- Bay yon aktif: Asiyen l bay yon anplwaye.
+- Revoke: Reprann li lè li fini.
+- Lis pa anplwaye: Sa chak moun dwe remèt.
+- Inventè aktif: Tout ekipman biznis la.
+- Attribuer: Attribuez un actif à un employé.
+- Révoquer: Récupérez-le à la fin.
+- Liste par employé: Ce que chacun doit rendre.
+- Inventaire: Tout le matériel de l'entreprise.
+
+## Asistan AI / Assistant IA
+Page: https://www.pointofsales.fr/aplikasyon/asistan-ai/
+Yon asistan AI nan sistèm nan. Yon modil AI pou ede ou travay pi vit. Mande yon demo pou wè sa li ka fè pou biznis ou.
+Un assistant IA dans le système. Un module IA pour vous aider à travailler plus vite. Demandez une démo pour voir ce qu'il peut faire pour vous.
+- Poze kesyon: Sou fason pou itilize sistèm nan.
+- Gen èd pi vit: San tann.
+- Ap grandi: Plis fonksyon ap vini.
+- Posez vos questions: Sur l'utilisation du système.
+- Aide plus rapide: Sans attendre.
+- En évolution: D'autres fonctions arrivent.
+
+## Brikabrak / Bric-à-brac
+Page: https://www.pointofsales.fr/aplikasyon/brikabrak/
+Prè sou gaj, ak foto ak enterè. Anrejistre chak objè, chak prè ak chak ranbousman.
+Prêts sur gage, avec photo et intérêts. Enregistrez chaque objet, chaque prêt et chaque remboursement.
+- Prè sou gaj: Prè a ak objè ki kite an gaj la.
+- To enterè: Enterè yo kalkile pou ou.
+- Foto objè a: Yon foto chak objè.
+- Ranbousman: Sa ki peye, sa ki rete.
+- Prêts sur gage: Le prêt et l'objet laissé en gage.
+- Taux d'intérêt: Les intérêts calculés pour vous.
+- Photo de l'objet: Une photo de chaque objet.
+- Remboursements: Ce qui est payé, ce qui reste.
+
+## CRM
+Page: https://www.pointofsales.fr/aplikasyon/crm/
+Pa kite okenn kliyan pèdi. Swiv prospè ou yo soti nan premye kontak rive nan vant lan.
+Ne perdez plus aucun client. Suivez vos prospects du premier contact jusqu'à la vente.
+- Leads: Tout moun ki enterese.
+- Swivi: Rapèl pou relanse yo.
+- Kanpay: Kontakte yon gwoup kliyan.
+- Pwopozisyon ak rapò: Wè sa ki ap mache.
+- Leads: Toutes les personnes intéressées.
+- Relances: Des rappels pour relancer.
+- Campagnes: Contactez un groupe de clients.
+- Propositions et rapports: Voyez ce qui fonctionne.
+
+## Depans / Dépenses
+Page: https://www.pointofsales.fr/aplikasyon/depans/
+Konnen kote lajan ou pase. Anrejistre lwaye, kouran, salè ak tout depans biznis la, pa kategori.
+Sachez où va votre argent. Enregistrez loyer, électricité, salaires et toutes les dépenses, par catégorie.
+- Kategori: Lwaye, kouran, transpò, elatriye.
+- Depans chak mwa: Depans ki tounen chak mwa.
+- Pa lokal: Konnen depans chak magazen.
+- Nan rapò pwofi: Depans yo soti sou benefis ou.
+- Catégories: Loyer, électricité, transport, etc.
+- Dépenses récurrentes: Les dépenses qui reviennent chaque mois.
+- Par site: Les dépenses de chaque magasin.
+- Dans le rapport de profit: Les dépenses déduites de votre bénéfice.
+
+## Dokiman / Documents
+Page: https://www.pointofsales.fr/aplikasyon/dokiman/
+Ekri dokiman ou yo nan BPRO. Yon editè tèks pou lèt, nòt ak pwosedi ou yo, sove ak biznis ou.
+Écrivez vos documents dans BPRO. Un éditeur de texte pour vos lettres, notes et procédures, gardés avec votre entreprise.
+- Editè tèks: Tankou Word.
+- Sove nan BPRO: Pa gen fichye ki pèdi ankò.
+- Pou tout ekip la: Chak moun jwenn sa li bezwen.
+- Éditeur de texte: Comme un traitement de texte.
+- Gardés dans BPRO: Plus de fichiers perdus.
+- Pour toute l'équipe: Chacun retrouve ce qu'il lui faut.
+
+## Dray klin / Pressing
+Page: https://www.pointofsales.fr/aplikasyon/dray-klin/
+Tikè a, dat la ak tablo atelye a. Vann nan kès la ak dat rad yo ap pare, enprime tikè a ak QR li, epi make rad yo pare ak yon sèl touche.
+Le ticket, la date et le tableau de l'atelier. Vendez à la caisse avec la date « Prêt le », imprimez le ticket avec son QR et marquez les vêtements prêts d'un seul geste.
+- Dat rad yo ap pare: Dat pou vin pran rad yo, sou chak vant.
+- Ijan: Sa ki ijan yo parèt an premye sou tablo a.
+- Tikè ak QR: Sou fakti a, ak kantite pyès yo.
+- Tablo atelye: Sou iPad: jodi a, demen, sa ki pare.
+- Kliyan an swiv: Li eskane QR la epi li wè si rad yo pare.
+- Etikèt: Youn pou chak pyès, ak barcode.
+- Avèti kliyan an: Yon mesaj WhatsApp tou pare pou voye.
+- Prêt le: La date de retrait sur chaque vente.
+- Urgent: Les urgents en premier sur le tableau.
+- Ticket et QR: Sur la facture, avec le nombre de pièces.
+- Tableau de l'atelier: Sur iPad : aujourd'hui, demain, prêts.
+- Suivi par le client: Il scanne le QR et voit si c'est prêt.
+- Étiquettes: Une par pièce, avec code-barres.
+- Prévenir le client: Un message WhatsApp prêt à envoyer.
+
+## Ekspedisyon / Expédition
+Page: https://www.pointofsales.fr/aplikasyon/ekspedisyon/
+Koli, bwat ak barik, swiv jis yo livre. Anrejistre chak anvwa, kalkile pri a, enprime etikèt yo epi bay kliyan an yon kòd pou l swiv koli li.
+Colis, boîtes et barils, suivis jusqu'à la livraison. Enregistrez chaque envoi, calculez le prix, imprimez les étiquettes et donnez au client un code de suivi.
+- Anvwa: Moun ki voye, moun ki resevwa, bato, avyon oswa wout.
+- Pri: Pa pyès, pa pwa oswa pa volim, ak yon minimòm.
+- Kòd pou swiv: Kliyan an wè chak etap ak dat li.
+- Etikèt ak bòdwo: Etikèt 4×6 ak barcode ak QR.
+- Kontenè ak manifès: Yon sèl estati pou tout kontenè a, manifès pou enprime.
+- Ranmasaj: Chofè a wè ranmasaj li yo sou telefòn li.
+- Peman: Avans, peman konplè oswa peye lè koli a rive.
+- WhatsApp: Yon mesaj tou pare chak fwa estati a chanje.
+- Rapò: Anvwa, pwa, kòb faktire, kòb antre ak kòb yo dwe.
+- Envois: Expéditeur, destinataire, bateau, avion ou route.
+- Tarifs: Par pièce, par poids ou par volume, avec un minimum.
+- Code de suivi: Le client voit chaque étape avec sa date.
+- Étiquettes et bordereau: Étiquettes 4×6 avec code-barres et QR.
+- Conteneurs et manifestes: Un statut pour tout le conteneur, manifeste à imprimer.
+- Ramassages: Le chauffeur voit ses ramassages sur son téléphone.
+- Paiement: Acompte, paiement complet ou paiement à l'arrivée.
+- WhatsApp: Un message prêt à chaque changement de statut.
+- Rapports: Envois, poids, montant facturé, encaissé et dû.
+
+## Fabrikasyon / Fabrication
+Page: https://www.pointofsales.fr/aplikasyon/fabrikasyon/
+Soti nan matyè premyè rive nan pwodwi fini. Mete resèt ou yo, swiv matyè premyè ak pwodiksyon, epi konnen konbyen chak pwodwi koute ou.
+Des matières premières au produit fini. Saisissez vos recettes, suivez matières premières et production, et connaissez le coût de chaque produit.
+- Resèt: Ki engredyan ak ki kantite pou chak pwodwi.
+- Matyè premyè: Stock la desann lè ou pwodwi.
+- Pwodiksyon: Anrejistre chak lo.
+- Pri revyen: Depans pwodiksyon nan rapò yo.
+- Recettes: Ingrédients et quantités par produit.
+- Matières premières: Le stock diminue à la production.
+- Production: Enregistrez chaque lot.
+- Coût de revient: Les dépenses de production dans les rapports.
+
+## Fakti / Facturation
+Page: https://www.pointofsales.fr/aplikasyon/fakti/
+Fakti ak resi pwofesyonèl. Chak tranzaksyon gen fakti l oswa resi l, ak non biznis ou.
+Factures et reçus professionnels. Chaque transaction a sa facture ou son reçu, au nom de votre entreprise.
+- Fakti pou chak vant: Kreye fakti a nan menm moman ak vant lan.
+- Bon livrezon: Bon de livraison ak bordereau d'expédition.
+- Kredi kliyan: Konnen ki fakti ki poko peye.
+- Peman pasyèl: Anrejistre plizyè peman sou yon fakti.
+- Une facture par vente: La facture est créée avec la vente.
+- Bons de livraison: Bon de livraison et bordereau d'expédition.
+- Crédit client: Voyez les factures impayées.
+- Paiements partiels: Plusieurs paiements sur une facture.
+
+## Fakti ki repete / Factures récurrentes
+Page: https://www.pointofsales.fr/aplikasyon/fakti-rekiran/
+Menm fakti a, chak mwa, san ou pa refè l. Pou yon abònman oswa yon lwaye, BPRO kreye fakti a nan dat ki prevwa a.
+La même facture, chaque mois, sans la refaire. Pour un abonnement ou un loyer, BPRO crée la facture à la date prévue.
+- Abònman: Yon vant ki repete.
+- Chak konbyen tan: Chak jou, chak mwa oswa chak ane.
+- Konbyen fwa: San fen, oswa yon kantite fwa ou fikse.
+- Kanpe: Kanpe oswa rekòmanse yon abònman.
+- Abonnements: Une vente qui se répète.
+- Fréquence: Tous les jours, tous les mois ou tous les ans.
+- Nombre de fois: Sans fin, ou un nombre fixé.
+- Arrêter: Arrêtez ou relancez un abonnement.
+
+## Fòmilè / Formulaires
+Page: https://www.pointofsales.fr/aplikasyon/fomile/
+Fòmilè ak kesyonè, san papye. Kreye yon fòmilè, pataje lyen an, epi jwenn tout repons yo nan BPRO.
+Formulaires et questionnaires, sans papier. Créez un formulaire, partagez le lien et retrouvez toutes les réponses dans BPRO.
+- Kreye yon fòmilè: Kòmanse ak yon modèl oswa yon paj vid.
+- Kesyon selon repons: Kesyon yo chanje selon repons yo.
+- Lyen pou pataje: Voye l bay kliyan oswa ekip ou.
+- Tout repons yo: Chak repons nan menm kote.
+- Créer un formulaire: Partez d'un modèle ou d'une page vide.
+- Questions conditionnelles: Les questions changent selon les réponses.
+- Lien à partager: Envoyez-le à vos clients ou à votre équipe.
+- Toutes les réponses: Chaque réponse au même endroit.
+
+## Founisè ak acha / Fournisseurs et achats
+Page: https://www.pointofsales.fr/aplikasyon/founise/
+Kontwole acha ou ak dèt ou. Anrejistre sa ou achte, sa ou peye ak sa ou dwe chak founisè.
+Contrôlez vos achats et vos dettes. Enregistrez ce que vous achetez, payez et devez à chaque fournisseur.
+- Bon kòmand: Kreye yon acha, stock la monte lè ou resevwa l.
+- Peye founisè: Swiv peman ak balans.
+- Retou founisè: Voye machandiz tounen.
+- Etikèt: Enprime etikèt depi acha a.
+- Bons de commande: Créez un achat, le stock monte à la réception.
+- Paiement fournisseurs: Suivez paiements et soldes.
+- Retours fournisseurs: Renvoyez la marchandise.
+- Étiquettes: Imprimez les étiquettes depuis l'achat.
+
+## Gym
+Page: https://www.pointofsales.fr/aplikasyon/gym/
+Manm, abònman ak prezans. Jere manm ou yo, abònman yo, peman ak prezans.
+Membres, abonnements et présences. Gérez vos membres, abonnements, paiements et présences.
+- Manm: Dosye chak manm.
+- Abònman: Plan ak dat ekspirasyon.
+- Peman: Konnen kiyès ki peye.
+- Prezans: Kiyès ki vini.
+- Membres: Le dossier de chaque membre.
+- Abonnements: Formules et dates d'expiration.
+- Paiements: Qui a payé.
+- Présences: Qui est venu.
+
+## Katalòg QR / Catalogue QR
+Page: https://www.pointofsales.fr/aplikasyon/katalog-qr/
+Yon katalòg ou ka pataje toupatou. Yon QR code ak yon lyen pou katalòg pwodwi ou, ak logo ak koulè biznis ou.
+Un catalogue à partager partout. Un QR code et un lien vers votre catalogue, avec votre logo et vos couleurs.
+- QR code pèsonalize: Mete l sou kontwa a, sou vitrin nan, sou flyer.
+- Lyen pou pataje: Voye l sou WhatsApp ak Facebook.
+- Pwodwi ki fini: Kliyan an wè lè yon pwodwi pa disponib.
+- Kòmand dirèk: Kliyan an chwazi epi kòmande.
+- QR code personnalisé: Sur le comptoir, la vitrine, les flyers.
+- Lien à partager: Sur WhatsApp et Facebook.
+- Ruptures de stock: Le client voit quand un produit n'est pas disponible.
+- Commande directe: Le client choisit et commande.
+
+## Kliyan / Clients
+Page: https://www.pointofsales.fr/aplikasyon/kliyan/
+Konnen kliyan ou yo, ak sa yo dwe ou. Istwa acha, peman, kredi ak balans chak kliyan, nan menm kote.
+Connaissez vos clients et ce qu'ils vous doivent. Historique d'achats, paiements, crédit et solde de chaque client, au même endroit.
+- Istwa kliyan: Tout acha yon kliyan.
+- Kredi ak limit: Fikse yon limit kredi pou chak kliyan.
+- Gwoup kliyan: Pri espesyal oswa rabè pou yon gwoup.
+- Enpòtasyon: Rantre lis kliyan ou depi Excel.
+- Historique client: Tous les achats d'un client.
+- Crédit et limite: Une limite de crédit par client.
+- Groupes de clients: Prix spécial ou remise pour un groupe.
+- Importation: Importez vos clients depuis Excel.
+
+## Kòmand WhatsApp / Commandes WhatsApp
+Page: https://www.pointofsales.fr/aplikasyon/kommand-whatsapp/
+Kliyan ou kòmande sou WhatsApp. Kliyan an chwazi nan katalòg ou a epi voye kòmand lan sou WhatsApp. Kòmand lan rantre nan BPRO kòm bouyon vant.
+Vos clients commandent sur WhatsApp. Le client choisit dans votre catalogue et envoie la commande sur WhatsApp. Elle arrive dans BPRO en brouillon de vente.
+- Detay kliyan: Non, telefòn ak adrès rive ak kòmand lan.
+- Bouyon vant: Ou konfime kòmand lan lè ou pare.
+- Livrezon: Ajoute frè livrezon ak livrè a.
+- Pa gen erè: Pa bezwen rekopye kòmand lan nan kaye.
+- Coordonnées du client: Nom, téléphone et adresse arrivent avec la commande.
+- Brouillon de vente: Vous confirmez quand vous êtes prêt.
+- Livraison: Ajoutez les frais et le livreur.
+- Moins d'erreurs: Plus besoin de recopier la commande.
+
+## Kont ak labank / Comptes et banques
+Page: https://www.pointofsales.fr/aplikasyon/kont-labank/
+Kès, labank, MonCash, NatCash, chak kont apa. Wè balans chak kont ak chak mouvman lajan.
+Caisse, banque, MonCash, NatCash, chaque compte à part. Voyez le solde de chaque compte et chaque mouvement d'argent.
+- Kont: Kès, labank, MonCash, NatCash.
+- Depo: Chak depo sou kont pa l.
+- Transfè ant kont: Soti nan kès la al labank, pa egzanp.
+- Rapò: Bilan, balans ak mouvman lajan.
+- Comptes: Caisse, banque, MonCash, NatCash.
+- Dépôts: Chaque dépôt sur son compte.
+- Transferts entre comptes: De la caisse à la banque, par exemple.
+- Rapports: Bilan, balance et flux de trésorerie.
+
+## Kontablite / Comptabilité
+Page: https://www.pointofsales.fr/aplikasyon/kontablite/
+Kontablite ki soti dirèkteman nan vant ou. Plan kontab ak mapaj tranzaksyon: kontab ou a konekte vant, peman, acha ak depans ak kont yo.
+Une comptabilité qui vient directement de vos ventes. Plan comptable et mappage des transactions : votre comptable relie ventes, paiements, achats et dépenses aux comptes.
+- Plan kontab: Kont biznis ou yo.
+- Mapaj tranzaksyon: Chak vant ak depans ale nan bon kont lan.
+- Jounal ak rapò: Rapò kontab pou kontab ou.
+- Mwens doub travay: Pa bezwen re-antre chif yo.
+- Plan comptable: Les comptes de votre entreprise.
+- Mappage des transactions: Chaque vente et dépense dans le bon compte.
+- Journal et rapports: Des rapports pour votre comptable.
+- Moins de double saisie: Plus besoin de ressaisir les chiffres.
+
+## Lavant / Ventes
+Page: https://www.pointofsales.fr/aplikasyon/lavant/
+Tout vant ou yo, nan yon sèl lis. Wè chak vant, sa ki peye, sa ki dwe ak sa ki an bouyon. Fè retou ak rabè san kaye.
+Toutes vos ventes dans une seule liste. Voyez chaque vente, ce qui est payé, dû ou en brouillon. Gérez retours et remises sans cahier.
+- Lis vant: Chèche yon vant pa dat, kliyan oswa lokal.
+- Estati peman: Peye, dwe, pasyèl.
+- Bouyon: Kòmand ki poko fini rete an bouyon jiskaske ou konfime yo.
+- Retou: Anrejistre yon retou, stock la remonte.
+- Rabè: Rabè sou yon vant oswa pa gwoup kliyan.
+- Notifikasyon: Voye avi vant lan bay kliyan an.
+- Liste des ventes: Recherchez par date, client ou site.
+- Statut de paiement: Payé, dû, partiel.
+- Brouillons: Les commandes non finalisées restent en brouillon jusqu'à confirmation.
+- Retours: Enregistrez un retour, le stock remonte.
+- Remises: Sur une vente ou par groupe de clients.
+- Notifications: Envoyez l'avis de vente au client.
+
+## Lekòl / École
+Page: https://www.pointofsales.fr/aplikasyon/lekol/
+Pou lekòl ak sant fòmasyon. Plan EDUCATION: elèv, pwofesè, klas, eskoladite, nòt ak kanè.
+Pour les écoles et centres de formation. Plan EDUCATION : élèves, professeurs, classes, scolarité, notes et bulletins.
+- Elèv ak pwofesè: Dosye yo nan yon sèl kote.
+- Klas ak pwogram: Òganize ane a.
+- Eskoladite: Swiv peman paran yo.
+- Nòt ak kanè: Rapò pou chak elèv.
+- Élèves et professeurs: Tous les dossiers au même endroit.
+- Classes et programmes: Organisez l'année.
+- Scolarité: Suivez les paiements des parents.
+- Notes et bulletins: Un rapport par élève.
+
+## Livrezon / Livraisons
+Page: https://www.pointofsales.fr/aplikasyon/livrezon/
+Swiv chak livrezon. Konnen ki kòmand ki emballe, ki sou wout ak ki livre, epi ki livrè ki pote l.
+Suivez chaque livraison. Sachez quelles commandes sont emballées, en route ou livrées, et par quel livreur.
+- Estati: Kòmande, emballe, ekspedye, livre, anile.
+- Pa livrè: Filtre livrezon pa livrè.
+- Peman: Peye, dwe, pasyèl, an reta.
+- Dokiman: Bon livrezon ak bordereau.
+- Statuts: Commandé, emballé, expédié, livré, annulé.
+- Par livreur: Filtrez les livraisons par livreur.
+- Paiement: Payé, dû, partiel, en retard.
+- Documents: Bon de livraison et bordereau.
+
+## Lokasyon machin / Location de voitures
+Page: https://www.pointofsales.fr/aplikasyon/location-machin/
+Machin ou yo, kontra yo ak kosyon yo. Rezève san de moun pa pran menm machin nan, fè kliyan an siyen kontra a epi ankese nan menm kès la.
+Votre flotte, vos contrats et vos cautions. Réservez sans double réservation, faites signer le contrat et encaissez dans la même caisse.
+- Machin yo: Plak, pri pa jou, pa semèn ak pa mwa, foto.
+- Planin: Yon liy pa machin, yon kolòn pa jou.
+- Kontra: Lisans, pyès idantite, opsyon, kontra A4 pou siyen.
+- Depa ak retou: Km, gaz, domaj, foto ak siyati.
+- Kosyon: Li rete apa de lavant, ou remèt li lè machin nan tounen.
+- Frè nan retou: Km anplis, gaz ki manke, reta.
+- Rapèl: Asirans, enspeksyon ak chanjman lwil ki pral rive.
+- Rapò: Kòb antre, jou lwe ak km pa machin.
+- Flotte: Plaque, prix par jour, semaine et mois, photos.
+- Planning: Une ligne par voiture, une colonne par jour.
+- Contrat: Permis, pièce d'identité, options, contrat A4 à signer.
+- Départ et retour: Km, carburant, dégâts, photos et signature.
+- Caution: Gardée à part des ventes, rendue au retour.
+- Frais au retour: Km en plus, carburant manquant, retard.
+- Rappels: Assurance, inspection et vidange à venir.
+- Rapports: Revenus, jours loués et km par voiture.
+
+## Mesaj WhatsApp / Messages WhatsApp
+Page: https://www.pointofsales.fr/aplikasyon/mesaj-whatsapp/
+Mesaj WhatsApp biznis ou, nan BPRO. Reponn kliyan ou yo depi nan BPRO epi voye fakti yo sou WhatsApp.
+Les messages WhatsApp de votre entreprise, dans BPRO. Répondez à vos clients depuis BPRO et envoyez-leur leurs factures sur WhatsApp.
+- Bwat mesaj: Tout mesaj yo nan menm kote.
+- Reponn kliyan: Tout ekip la ka reponn.
+- Fakti sou WhatsApp: Voye fakti a nan yon klik.
+- Nimewo pa w: Pwòp nimewo WhatsApp ou.
+- Boîte de réception: Tous les messages au même endroit.
+- Répondre aux clients: Toute l'équipe peut répondre.
+- Factures sur WhatsApp: Envoyez la facture en un clic.
+- Votre numéro: Votre propre numéro WhatsApp.
+
+## Otèl / Hôtel
+Page: https://www.pointofsales.fr/aplikasyon/otel/
+Modil pou otèl. Yon modil pou biznis lojman. Mande yon demo pou wè si li adapte ak otèl ou.
+Module hôtel. Un module pour l'hébergement. Demandez une démo pour voir s'il convient à votre hôtel.
+- Chanm ak rezèvasyon: Selon konfigirasyon ou.
+- Fakti: Ak menm sistèm vant lan.
+- Rapò: Ak rès biznis la.
+- Chambres et réservations: Selon votre configuration.
+- Facturation: Avec le même système de vente.
+- Rapports: Avec le reste de l'entreprise.
+
+## Jere plizyè boutik ak depo sou yon sèl ekran | BPRO POS
+Page: https://www.pointofsales.fr/aplikasyon/plizye-boutik/
+Jere tout boutik ou ak depo ou sou yon sèl ekran. Stock, lavant ak anplwaye chak boutik ak depo sou yon sèl ekran. Transfè ant boutik ak rapò pa lokal.
+- Anvan
+- Ak BPRO
+- START
+- BUSINESS
+- CORPORATE
+- EDUCATION
+
+## POS / Caisse (POS)
+Page: https://www.pointofsales.fr/aplikasyon/pos/
+Yon kès ki rapid, menm lè gen moun. Fè lavant sou òdinatè, tablèt oswa yon ti aparèy nan men ou. Eskane pwodwi, aksepte peman epi enprime resi a.
+Une caisse rapide, même quand il y a du monde. Vendez sur ordinateur, tablette ou terminal mobile. Scannez les produits, encaissez et imprimez le reçu.
+- Vann an kèk klik: Chwazi pwodwi oswa eskane barcode, panye a kalkile tout bagay.
+- Plizyè fason pou peye: Kach, kat, chèk, virement labank, oswa de metòd sou yon sèl vant.
+- Resi touswit: Enprime resi a oswa voye l bay kliyan an.
+- Sispann yon vant: Mete yon vant sou kote ak yon nimewo, kesye a reprann li pou l touche.
+- Inite pake ak kès: Vann yon pyès, yon pake oswa yon kès sou menm pwodwi a.
+- Kès ouvè, kès fèmen: Louvri kès la ak lajan depa, fèmen l ak total jounen an.
+- Vendre en quelques clics: Choisissez ou scannez les produits, le panier calcule tout.
+- Plusieurs moyens de paiement: Espèces, carte, chèque, virement, ou deux moyens sur une même vente.
+- Reçu immédiat: Imprimez le reçu ou envoyez-le au client.
+- Suspendre une vente: Mettez une vente en attente avec un numéro, le caissier la reprend pour encaisser.
+- Unités, paquets et caisses: Vendez à la pièce, au paquet ou à la caisse sur le même produit.
+- Ouverture et fermeture de caisse: Ouvrez avec un fonds de caisse, fermez avec le total du jour.
+
+## Prezans / Présence
+Page: https://www.pointofsales.fr/aplikasyon/prezans/
+Konnen kiyès ki la chak maten. Pwentaj ak kat idantifikasyon NFC oswa QR, prezans ak absans.
+Sachez qui est là chaque matin. Pointage par carte NFC ou QR, présences et absences.
+- Kat ID: Kat idantifikasyon pou chak anplwaye.
+- Pwentaj NFC / QR: Anplwaye a pwente lè l rive.
+- Absans: Wè kiyès ki pa vini.
+- Istwa: Prezans chak moun pa mwa.
+- Carte d'identification: Une carte pour chaque employé.
+- Pointage NFC / QR: L'employé pointe en arrivant.
+- Absences: Voyez qui n'est pas venu.
+- Historique: Les présences de chacun par mois.
+
+## Pwojè ak travay / Projets et tâches
+Page: https://www.pointofsales.fr/aplikasyon/pwoje/
+Travay ekip la, pa nan tèt ou. Lis travay, rapèl ak mesaj pou ekip la.
+Le travail d'équipe, pas dans votre tête. Listes de tâches, rappels et messages pour l'équipe.
+- To-do: Bay chak moun travay li.
+- Pwojè: Swiv avansman.
+- Rapèl: Pa bliye anyen.
+- Mesaj: Kominike andedan sistèm nan.
+- To-do: Assignez les tâches.
+- Projets: Suivez l'avancement.
+- Rappels: N'oubliez rien.
+- Messages: Communiquez dans le système.
+
+## QR MonCash / NatCash
+Page: https://www.pointofsales.fr/aplikasyon/qr-moncash-natcash/
+QR ou ak kantite egzak la sou ekran kliyan an. Kliyan an wè total la epi li eskane QR MonCash oswa NatCash ou pou l peye.
+Votre QR et le montant exact sur l'écran client. Le client voit le total et scanne votre QR MonCash ou NatCash pour payer.
+- QR pa w: Pwòp QR MonCash oswa NatCash ou.
+- Kantite egzak: Total vant lan bò kote QR la.
+- Ekran kliyan: Li parèt sou ekran ki bay sou kliyan an.
+- Votre QR: Votre propre QR MonCash ou NatCash.
+- Montant exact: Le total de la vente à côté du QR.
+- Écran client: Affiché sur l'écran tourné vers le client.
+
+## Randevou / Rendez-vous
+Page: https://www.pointofsales.fr/aplikasyon/randevou/
+Ajanda kliyan ou yo. Note chak randevou ak kliyan an, lè a ak anplwaye k ap resevwa l la.
+L'agenda de vos clients. Notez chaque rendez-vous avec le client, l'heure et l'employé qui le reçoit.
+- Rezèvasyon: Kliyan, dat ak lè.
+- Anplwaye: Kwafè oswa teknisyen ki chwazi a.
+- Kalandriye: Randevou jounen an ak semèn nan.
+- Réservations: Client, date et heure.
+- Employé: Le coiffeur ou le technicien choisi.
+- Agenda: Les rendez-vous du jour et de la semaine.
+
+## Rapò / Rapports
+Page: https://www.pointofsales.fr/aplikasyon/rapo/
+Pran desizyon ak chif. Lavant, depans, stock ak pwofi, pa jou, pa lokal, pa pwodwi.
+Décidez avec des chiffres. Ventes, dépenses, stock et profit, par jour, par site, par produit.
+- Tablo bò: Vant jodi a, depans, alèt stock.
+- Pwofi: Benefis apre depans.
+- Rapò stock: Sa ki rete, valè stock la.
+- Pa lokal ak pa anplwaye: Konpare magazen ak vandè.
+- Tableau de bord: Ventes du jour, dépenses, alertes de stock.
+- Profit: Le bénéfice après dépenses.
+- Rapport de stock: Ce qui reste et sa valeur.
+- Par site et par employé: Comparez magasins et vendeurs.
+
+## Reparasyon / Réparations
+Page: https://www.pointofsales.fr/aplikasyon/reparasyon/
+Swiv chak travay reparasyon. Anrejistre reparasyon, swiv estati travay la ak pyès ki itilize.
+Suivez chaque réparation. Enregistrez les réparations, suivez le statut et les pièces utilisées.
+- Fich reparasyon: Kliyan, aparèy oswa machin, pwoblèm.
+- Estati: Kote travay la ye.
+- Pyès: Pyès yo soti nan stock.
+- Fakti: Fakti sèvis ak pyès ansanm.
+- Fiche de réparation: Client, appareil ou véhicule, problème.
+- Statut: Où en est le travail.
+- Pièces: Les pièces sortent du stock.
+- Facture: Service et pièces sur une facture.
+
+## Resous imen / Ressources humaines
+Page: https://www.pointofsales.fr/aplikasyon/resous-imen/
+Ekip ou, byen òganize. Dosye anplwaye, pòs, depatman, salè ak peman, ak aksè chak moun nan sistèm nan.
+Votre équipe, bien organisée. Dossiers employés, postes, départements, salaires et paie, avec les accès de chacun.
+- Dosye anplwaye: Pòs, depatman, dat anbochaj.
+- Pèyrol: Salè ak peman depi anbochaj.
+- Wòl ak aksè: Chak moun wè sèlman sa li bezwen.
+- Komisyon: Komisyon vandè yo.
+- Dossier employé: Poste, département, date d'embauche.
+- Paie: Salaires et paiements depuis l'embauche.
+- Rôles et accès: Chacun ne voit que ce dont il a besoin.
+- Commissions: Les commissions des vendeurs.
+
+## Restoran / Restaurant
+Page: https://www.pointofsales.fr/aplikasyon/restoran/
+Tab, sèvè ak kwizin. Pran kòmand sou tab, voye l nan kwizin, epi fèmen fakti a nan menm kès la.
+Tables, serveurs et cuisine. Prenez la commande à table, envoyez-la en cuisine et encaissez dans la même caisse.
+- Tab: Wè ki tab ki okipe.
+- Sèvè: Chak kòmand sou non sèvè a.
+- Ekran kwizin: Kwizin nan wè kòmand lan touswit.
+- Sipleman: Opsyon ak sipleman sou chak plat.
+- Sou plas, pote ale, livrezon: Tip sèvis la sou chak vant.
+- Rapò: Lavant pa tab ak pa sèvè.
+- Tables: Voyez quelles tables sont occupées.
+- Serveurs: Chaque commande au nom du serveur.
+- Écran cuisine: La cuisine voit la commande tout de suite.
+- Suppléments: Options et suppléments sur chaque plat.
+- Sur place, à emporter, livraison: Le type de service sur chaque vente.
+- Rapports: Ventes par table et par serveur.
+
+## Sabotay
+Page: https://www.pointofsales.fr/aplikasyon/sabotay/
+Sabotay ou, san kaye. Swiv chak manm, kotizasyon li ak retrè li.
+Votre sabotay, sans cahier. Suivez chaque membre, ses cotisations et ses retraits.
+- Manm: Lis manm ou yo.
+- Kotizasyon: Chak vèsman anrejistre.
+- Retrè: Kiyès ki retire, ak ki lè.
+- Swiv chak manm: Sa chak manm vèse.
+- Membres: La liste de vos membres.
+- Cotisations: Chaque versement enregistré.
+- Retraits: Qui a retiré, et quand.
+- Suivi par membre: Ce que chaque membre a versé.
+
+## Salon ak barbershop / Salon et barbershop
+Page: https://www.pointofsales.fr/aplikasyon/salon/
+Chak sèvis sou non kwafè a. Vann sèvis ak pwodwi, swiv chak kwafè ak komisyon li.
+Chaque service au nom du coiffeur. Vendez services et produits, suivez chaque coiffeur et ses commissions.
+- Vant pa kwafè: Kwafè a chwazi sou chak vant.
+- Disponiblite: Kiyès ki lib, kiyès ki an poz.
+- Randevou: Randevou jounen an.
+- Komisyon: Sa chak kwafè fè.
+- Rapò pa kwafè: Lavant chak kwafè.
+- Vente par coiffeur: Le coiffeur choisi sur chaque vente.
+- Disponibilité: Qui est libre, qui est en pause.
+- Rendez-vous: Les rendez-vous de la journée.
+- Commissions: Ce que chaque coiffeur a gagné.
+- Rapport par coiffeur: Ventes de chaque coiffeur.
+
+## Vann san entènèt / Vente hors ligne
+Page: https://www.pointofsales.fr/aplikasyon/san-entenet/
+Entènèt koupe, kès la kontinye. Vann san entènèt. Tout bagay mete ajou poukont yo lè koneksyon an tounen.
+Internet coupe, la caisse continue. Vendez sans internet. Tout se met à jour seul quand la connexion revient.
+- Vann san entènèt: Pwodwi ak kliyan yo rete disponib.
+- Mizajou otomatik: Vant yo monte poukont yo lè entènèt la tounen.
+- Pa gen doub: Yon vant ki voye de fwa konte yon sèl fwa.
+- Kòd PIN: Chak anplwaye gen kòd pa l.
+- Aparèy: Wè aparèy ki konekte yo, retire yon aparèy ki pèdi.
+- Android ak telefòn: Aplikasyon Android, oswa sou ekran telefòn ou.
+- Vente hors ligne: Produits et clients restent disponibles.
+- Synchronisation: Les ventes partent seules au retour d'internet.
+- Pas de doublon: Une vente envoyée deux fois compte une fois.
+- Code PIN: Chaque employé a son code.
+- Appareils: Voyez les appareils connectés, retirez un appareil perdu.
+- Android et téléphone: Application Android, ou sur l'écran d'accueil du téléphone.
+
+## Siyati elektwonik / Signature électronique
+Page: https://www.pointofsales.fr/aplikasyon/siyati/
+Fè moun siyen dokiman ou sou telefòn. Voye yon lyen, moun nan siyen sou telefòn li, dokiman siyen an rete nan BPRO.
+Faites signer vos documents sur téléphone. Envoyez un lien, la personne signe sur son téléphone, le document signé reste dans BPRO.
+- Lyen pou siyen: Yon lyen pou voye bay moun nan.
+- Voye sou WhatsApp: Lyen an pati sou WhatsApp ou.
+- Siyen sou telefòn: Pa bezwen enprime.
+- Dokiman sove: Chak dokiman siyen rete nan BPRO.
+- Lien de signature: Un lien à envoyer à la personne.
+- Envoi par WhatsApp: Le lien part par votre WhatsApp.
+- Signature sur téléphone: Pas besoin d'imprimer.
+- Documents gardés: Chaque document signé reste dans BPRO.
+
+## Sòl / Sòl (tour à tour)
+Page: https://www.pointofsales.fr/aplikasyon/sol/
+Sòl ou, chak moun nan tou pa l, san kaye. Kreye gwoup la, ranmase kòb men yo, wè kiyès ki an reta epi bay moun ki nan tou pa l la kòb la.
+Votre sòl, tour à tour, sans cahier. Créez le groupe, encaissez les mains, voyez qui est en retard et payez le pot à la personne dont c'est le tour.
+- Gwoup: Kòb pa men, chak jou, chak semèn oswa chak mwa.
+- Lòd tou yo: Fikse depi nan kòmansman oswa tire osò.
+- Ranmase kòb: Youn oswa plizyè tou an menm tan.
+- Reta: Kiyès ki an reta, ak konbyen tou.
+- Bay kòb la: Bay moun ki nan tou pa l la, pa anvan dat li.
+- Frè responsab la: Okenn, fiks oswa yon pousantaj sou kòb la.
+- Resi: Sou papye 80 mm oswa sou WhatsApp.
+- Groupes: Montant par main, chaque jour, semaine ou mois.
+- Ordre des tours: Fixé au départ ou tiré au sort.
+- Encaisser: Un ou plusieurs tours à la fois.
+- Retards: Qui est en retard, et de combien de tours.
+- Payer le pot: À la main dont c'est le tour, pas avant sa date.
+- Frais du gérant: Aucun, fixe ou pourcentage du pot.
+- Reçus: Sur papier 80 mm ou par WhatsApp.
+
+## Stock
+Page: https://www.pointofsales.fr/aplikasyon/stock/
+Konnen sa ou genyen, menm lè ou pa la. Chak vant ak chak acha mete stock la ajou poukont li. Ou wè sa ki antre, sa ki soti ak sa ki prèske fini.
+Sachez ce que vous avez, même à distance. Chaque vente et chaque achat met le stock à jour. Vous voyez les entrées, les sorties et les produits presque épuisés.
+- Stock ajou otomatikman: Lavant fè l desann, acha fè l monte.
+- Alèt stock: Konnen lè yon pwodwi prèske fini.
+- Plizyè lokal: Swiv stock chak magazen oswa depo.
+- Transfè: Deplase machandiz ant lokal yo, ak estati an atant, an tranzit, fini.
+- Ajisteman: Anrejistre pwodwi kase, pèdi, oswa envantè.
+- Etikèt ak barcode: Enprime etikèt pou pwodwi ou yo.
+- Stock mis à jour automatiquement: Les ventes le diminuent, les achats l'augmentent.
+- Alertes de stock: Sachez quand un produit est presque épuisé.
+- Plusieurs sites: Suivez le stock de chaque magasin ou dépôt.
+- Transferts: Déplacez la marchandise entre sites : en attente, en transit, terminé.
+- Ajustements: Enregistrez la casse, les pertes ou l'inventaire.
+- Étiquettes et codes-barres: Imprimez les étiquettes de vos produits.
+
+## Tablo bò pèsonalize / Tableau de bord personnalisé
+Page: https://www.pointofsales.fr/aplikasyon/tablo-bo/
+Tablo bò ou, jan ou vle l. Chwazi chif ou vle wè lè ou louvri BPRO.
+Votre tableau de bord, comme vous le voulez. Choisissez les chiffres que vous voulez voir en ouvrant BPRO.
+- Blòk pou chwazi: Ajoute oswa retire blòk.
+- Yon blòk pa modil: Lavant, stock, depans ak plis.
+- Chif jounen an: Sa ki konte, depi w louvri.
+- Blocs à choisir: Ajoutez ou retirez des blocs.
+- Un bloc par module: Ventes, stock, dépenses et plus.
+- Chiffres du jour: Ce qui compte, dès l'ouverture.
+
+## Tablo kalkil / Tableurs
+Page: https://www.pointofsales.fr/aplikasyon/tablo-kalkil/
+Tablo kalkil ou, nan BPRO. Fè kalkil ak lis ou san soti nan BPRO.
+Vos tableaux de calcul, dans BPRO. Faites vos calculs et vos listes sans sortir de BPRO.
+- Tablo: Liy ak kolòn, tankou yon tableur.
+- Fòmil: Kalkil yo fèt poukont yo.
+- Sove nan biznis ou: Ekip ou jwenn yo nan BPRO.
+- Tableaux: Lignes, colonnes, comme un tableur.
+- Formules: Les calculs se font seuls.
+- Gardés dans votre entreprise: Votre équipe les retrouve dans BPRO.
+
+## Transfè lajan / Transferts d'argent
+Page: https://www.pointofsales.fr/aplikasyon/transfe-lajan/
+Zelle, MonCash ak NatCash nan kès la. Depo, retrè, transfè oswa rechaj. Frè yo kalkile, kliyan an jwenn resi li, epi ou wè balans chak kont.
+Zelle, MonCash et NatCash à la caisse. Dépôt, retrait, transfert ou recharge. Les frais se calculent, le client reçoit son reçu, et vous voyez le solde de chaque compte.
+- 4 operasyon: Depo, retrè, transfè ak rechaj.
+- Frè: Griy pou chak sèvis, oswa komisyon ou tape.
+- Li yon kapti: Yon kapti Zelle, MonCash oswa NatCash ranpli fòm nan.
+- To dola: To jounen an sou chak transfè.
+- Balans chak kont: Balans depa, apre sa chak tranzaksyon.
+- Livrè tranzaksyon: Balans apre chak liy, pou enprime.
+- Istwa: Filtre pa dat, sèvis ak ajan, ekspò Excel.
+- Anile yon transfè: Ak rezon an, kòb la tounen nan kès la.
+- Foto prèv: Yon foto ki rete ak transfè a.
+- Resi: Yon resi pou chak kliyan.
+- 4 opérations: Dépôt, retrait, transfert et recharge.
+- Frais: Grille par service, ou commission tapée.
+- Lire une capture: Une capture Zelle, MonCash ou NatCash remplit le formulaire.
+- Taux du dollar: Le taux du jour sur chaque transfert.
+- Solde par compte: Solde de départ, puis chaque transaction.
+- Livret des transactions: Le solde après chaque ligne, à imprimer.
+- Historique: Filtres par date, service et agent, export Excel.
+- Annuler un transfert: Avec la raison, l'argent revient dans la caisse.
+- Photo de preuve: Une photo gardée avec le transfert.
+- Reçu: Un reçu pour chaque client.
+
+## WooCommerce
+Page: https://www.pointofsales.fr/aplikasyon/woocommerce/
+Magazen fizik ak magazen sou entènèt, ansanm. Nan plan CORPORATE: konekte sit WooCommerce ou pou pwodwi, stock ak kòmand rete menm jan.
+Magasin physique et boutique en ligne, ensemble. Dans le plan CORPORATE : connectez votre site WooCommerce pour synchroniser produits, stock et commandes.
+- Pwodwi: Menm pwodwi yo sou sit la.
+- Stock: Yon sèl stock pou de kote yo.
+- Kòmand: Kòmand sou entènèt rantre nan BPRO.
+- Jounal sync: Wè chak senkronizasyon.
+- Produits: Les mêmes produits sur le site.
+- Stock: Un seul stock pour les deux.
+- Commandes: Les commandes en ligne arrivent dans BPRO.
+- Journal de synchro: Voyez chaque synchronisation.
+

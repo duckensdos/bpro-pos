@@ -1,0 +1,265 @@
+# BPRO POS (pointofsales.fr)
+
+> BPRO POS is business software for shops and service businesses in Haiti: till (caisse), stock, money, team, customers and special apps per trade. It works on computer, tablet and phone, keeps selling without internet, and is available in Haitian Creole and French. The website is pointofsales.fr; the app runs at app.pointofsales.fr.
+
+Languages: the main pages are in Haitian Creole (ht), the pages under /fr/ are in French. 308 features in 25 groups, 45 apps.
+Contact: WhatsApp +509 4383 0148, support@pointofsales.fr. Sign-up: https://www.pointofsales.fr/eseye/
+
+## Start here
+- [BPRO POS](https://www.pointofsales.fr/): BPRO POS: lavant, stock, kliyan, founisè, depans, anplwaye ak pwofi sou yon sèl platfòm. Fèt pou biznis ann Ayiti.
+- [BPRO POS](https://www.pointofsales.fr/fr/): BPRO POS : ventes, stock, clients, fournisseurs, dépenses, employés et profit sur une seule plateforme. Conçu pour les entreprises en Haïti.
+- [Tout fonksyonalite BPRO POS](https://www.pointofsales.fr/fonksyonalite/): Tout sa ou jwenn nan BPRO POS: kès, stock, lajan, ekip, kliyan, AI ak zouti pou chak tip biznis. 308 fonksyonalite, liy pa liy.
+- [Toutes les fonctionnalités de BPRO POS](https://www.pointofsales.fr/fr/fonctionnalites/): Tout ce que vous avez dans BPRO POS : caisse, stock, argent, équipe, clients, IA et outils pour chaque type d'entreprise. 308 fonctionnalités, ligne par ligne.
+- [Full feature list for AI assistants](https://www.pointofsales.fr/llms-full.txt): every feature and every app, French and Kreyòl, plain text
+
+## Apps (Kreyòl)
+- [Aktif](https://www.pointofsales.fr/aplikasyon/aktif/): Òdinatè, telefòn, machin, zouti: bay yo, swiv yo, reprann yo.
+- [Asistan AI](https://www.pointofsales.fr/aplikasyon/asistan-ai/): Yon modil AI pou ede ou travay pi vit. Mande yon demo pou wè sa li ka fè pou biznis ou.
+- [Brikabrak](https://www.pointofsales.fr/aplikasyon/brikabrak/): Anrejistre chak objè, chak prè ak chak ranbousman.
+- [CRM](https://www.pointofsales.fr/aplikasyon/crm/): Swiv prospè ou yo soti nan premye kontak rive nan vant lan.
+- [Depans](https://www.pointofsales.fr/aplikasyon/depans/): Anrejistre lwaye, kouran, salè ak tout depans biznis la, pa kategori.
+- [Dokiman](https://www.pointofsales.fr/aplikasyon/dokiman/): Yon editè tèks pou lèt, nòt ak pwosedi ou yo, sove ak biznis ou.
+- [Dray klin](https://www.pointofsales.fr/aplikasyon/dray-klin/): Vann nan kès la ak dat rad yo ap pare, enprime tikè a ak QR li, epi make rad yo pare ak yon sèl touche.
+- [Ekspedisyon](https://www.pointofsales.fr/aplikasyon/ekspedisyon/): Anrejistre chak anvwa, kalkile pri a, enprime etikèt yo epi bay kliyan an yon kòd pou l swiv koli li.
+- [Fabrikasyon](https://www.pointofsales.fr/aplikasyon/fabrikasyon/): Mete resèt ou yo, swiv matyè premyè ak pwodiksyon, epi konnen konbyen chak pwodwi koute ou.
+- [Fakti](https://www.pointofsales.fr/aplikasyon/fakti/): Chak tranzaksyon gen fakti l oswa resi l, ak non biznis ou.
+- [Fakti ki repete](https://www.pointofsales.fr/aplikasyon/fakti-rekiran/): Pou yon abònman oswa yon lwaye, BPRO kreye fakti a nan dat ki prevwa a.
+- [Fòmilè](https://www.pointofsales.fr/aplikasyon/fomile/): Kreye yon fòmilè, pataje lyen an, epi jwenn tout repons yo nan BPRO.
+- [Founisè ak acha](https://www.pointofsales.fr/aplikasyon/founise/): Anrejistre sa ou achte, sa ou peye ak sa ou dwe chak founisè.
+- [Gym](https://www.pointofsales.fr/aplikasyon/gym/): Jere manm ou yo, abònman yo, peman ak prezans.
+- [Katalòg QR](https://www.pointofsales.fr/aplikasyon/katalog-qr/): Yon QR code ak yon lyen pou katalòg pwodwi ou, ak logo ak koulè biznis ou.
+- [Kliyan](https://www.pointofsales.fr/aplikasyon/kliyan/): Istwa acha, peman, kredi ak balans chak kliyan, nan menm kote.
+- [Kòmand WhatsApp](https://www.pointofsales.fr/aplikasyon/kommand-whatsapp/): Kliyan an chwazi nan katalòg ou a epi voye kòmand lan sou WhatsApp. Kòmand lan rantre nan BPRO kòm bouyon vant.
+- [Kont ak labank](https://www.pointofsales.fr/aplikasyon/kont-labank/): Wè balans chak kont ak chak mouvman lajan.
+- [Kontablite](https://www.pointofsales.fr/aplikasyon/kontablite/): Plan kontab ak mapaj tranzaksyon: kontab ou a konekte vant, peman, acha ak depans ak kont yo.
+- [Lavant](https://www.pointofsales.fr/aplikasyon/lavant/): Wè chak vant, sa ki peye, sa ki dwe ak sa ki an bouyon. Fè retou ak rabè san kaye.
+- [Lekòl](https://www.pointofsales.fr/aplikasyon/lekol/): Plan EDUCATION: elèv, pwofesè, klas, eskoladite, nòt ak kanè.
+- [Livrezon](https://www.pointofsales.fr/aplikasyon/livrezon/): Konnen ki kòmand ki emballe, ki sou wout ak ki livre, epi ki livrè ki pote l.
+- [Lokasyon machin](https://www.pointofsales.fr/aplikasyon/location-machin/): Rezève san de moun pa pran menm machin nan, fè kliyan an siyen kontra a epi ankese nan menm kès la.
+- [Mesaj WhatsApp](https://www.pointofsales.fr/aplikasyon/mesaj-whatsapp/): Reponn kliyan ou yo depi nan BPRO epi voye fakti yo sou WhatsApp.
+- [Otèl](https://www.pointofsales.fr/aplikasyon/otel/): Yon modil pou biznis lojman. Mande yon demo pou wè si li adapte ak otèl ou.
+- [Jere plizyè boutik ak depo sou yon sèl ekran | BPRO POS](https://www.pointofsales.fr/aplikasyon/plizye-boutik/): Stock, lavant ak anplwaye chak boutik ak depo sou yon sèl ekran. Transfè ant boutik ak rapò pa lokal.
+- [POS](https://www.pointofsales.fr/aplikasyon/pos/): Fè lavant sou òdinatè, tablèt oswa yon ti aparèy nan men ou. Eskane pwodwi, aksepte peman epi enprime resi a.
+- [Prezans](https://www.pointofsales.fr/aplikasyon/prezans/): Pwentaj ak kat idantifikasyon NFC oswa QR, prezans ak absans.
+- [Pwojè ak travay](https://www.pointofsales.fr/aplikasyon/pwoje/): Lis travay, rapèl ak mesaj pou ekip la.
+- [QR MonCash / NatCash](https://www.pointofsales.fr/aplikasyon/qr-moncash-natcash/): Kliyan an wè total la epi li eskane QR MonCash oswa NatCash ou pou l peye.
+- [Randevou](https://www.pointofsales.fr/aplikasyon/randevou/): Note chak randevou ak kliyan an, lè a ak anplwaye k ap resevwa l la.
+- [Rapò](https://www.pointofsales.fr/aplikasyon/rapo/): Lavant, depans, stock ak pwofi, pa jou, pa lokal, pa pwodwi.
+- [Reparasyon](https://www.pointofsales.fr/aplikasyon/reparasyon/): Anrejistre reparasyon, swiv estati travay la ak pyès ki itilize.
+- [Resous imen](https://www.pointofsales.fr/aplikasyon/resous-imen/): Dosye anplwaye, pòs, depatman, salè ak peman, ak aksè chak moun nan sistèm nan.
+- [Restoran](https://www.pointofsales.fr/aplikasyon/restoran/): Pran kòmand sou tab, voye l nan kwizin, epi fèmen fakti a nan menm kès la.
+- [Sabotay](https://www.pointofsales.fr/aplikasyon/sabotay/): Swiv chak manm, kotizasyon li ak retrè li.
+- [Salon ak barbershop](https://www.pointofsales.fr/aplikasyon/salon/): Vann sèvis ak pwodwi, swiv chak kwafè ak komisyon li.
+- [Vann san entènèt](https://www.pointofsales.fr/aplikasyon/san-entenet/): Vann san entènèt. Tout bagay mete ajou poukont yo lè koneksyon an tounen.
+- [Siyati elektwonik](https://www.pointofsales.fr/aplikasyon/siyati/): Voye yon lyen, moun nan siyen sou telefòn li, dokiman siyen an rete nan BPRO.
+- [Sòl](https://www.pointofsales.fr/aplikasyon/sol/): Kreye gwoup la, ranmase kòb men yo, wè kiyès ki an reta epi bay moun ki nan tou pa l la kòb la.
+- [Stock](https://www.pointofsales.fr/aplikasyon/stock/): Chak vant ak chak acha mete stock la ajou poukont li. Ou wè sa ki antre, sa ki soti ak sa ki prèske fini.
+- [Tablo bò pèsonalize](https://www.pointofsales.fr/aplikasyon/tablo-bo/): Chwazi chif ou vle wè lè ou louvri BPRO.
+- [Tablo kalkil](https://www.pointofsales.fr/aplikasyon/tablo-kalkil/): Fè kalkil ak lis ou san soti nan BPRO.
+- [Transfè lajan](https://www.pointofsales.fr/aplikasyon/transfe-lajan/): Depo, retrè, transfè oswa rechaj. Frè yo kalkile, kliyan an jwenn resi li, epi ou wè balans chak kont.
+- [WooCommerce](https://www.pointofsales.fr/aplikasyon/woocommerce/): Nan plan CORPORATE: konekte sit WooCommerce ou pou pwodwi, stock ak kòmand rete menm jan.
+
+## Applications (French)
+- [Assistant IA](https://www.pointofsales.fr/fr/applications/asistan-ai/): Un module IA pour vous aider à travailler plus vite. Demandez une démo pour voir ce qu'il peut faire pour vous.
+- [Bric-à-brac](https://www.pointofsales.fr/fr/applications/brikabrak/): Enregistrez chaque objet, chaque prêt et chaque remboursement.
+- [Documents](https://www.pointofsales.fr/fr/applications/dokiman/): Un éditeur de texte pour vos lettres, notes et procédures, gardés avec votre entreprise.
+- [Pressing](https://www.pointofsales.fr/fr/applications/dray-klin/): Vendez à la caisse avec la date « Prêt le », imprimez le ticket avec son QR et marquez les vêtements prêts d'un seul geste.
+- [Expédition](https://www.pointofsales.fr/fr/applications/ekspedisyon/): Enregistrez chaque envoi, calculez le prix, imprimez les étiquettes et donnez au client un code de suivi.
+- [Fabrication](https://www.pointofsales.fr/fr/applications/fabrikasyon/): Saisissez vos recettes, suivez matières premières et production, et connaissez le coût de chaque produit.
+- [Facturation](https://www.pointofsales.fr/fr/applications/fakti/): Chaque transaction a sa facture ou son reçu, au nom de votre entreprise.
+- [Factures récurrentes](https://www.pointofsales.fr/fr/applications/fakti-rekiran/): Pour un abonnement ou un loyer, BPRO crée la facture à la date prévue.
+- [Formulaires](https://www.pointofsales.fr/fr/applications/fomile/): Créez un formulaire, partagez le lien et retrouvez toutes les réponses dans BPRO.
+- [Gym](https://www.pointofsales.fr/fr/applications/gym/): Gérez vos membres, abonnements, paiements et présences.
+- [Catalogue QR](https://www.pointofsales.fr/fr/applications/katalog-qr/): Un QR code et un lien vers votre catalogue, avec votre logo et vos couleurs.
+- [Clients](https://www.pointofsales.fr/fr/applications/kliyan/): Historique d'achats, paiements, crédit et solde de chaque client, au même endroit.
+- [Comptes et banques](https://www.pointofsales.fr/fr/applications/kont-labank/): Voyez le solde de chaque compte et chaque mouvement d'argent.
+- [Comptabilité](https://www.pointofsales.fr/fr/applications/kontablite/): Plan comptable et mappage des transactions : votre comptable relie ventes, paiements, achats et dépenses aux comptes.
+- [École](https://www.pointofsales.fr/fr/applications/lekol/): Plan EDUCATION : élèves, professeurs, classes, scolarité, notes et bulletins.
+- [Location de voitures](https://www.pointofsales.fr/fr/applications/location-machin/): Réservez sans double réservation, faites signer le contrat et encaissez dans la même caisse.
+- [Messages WhatsApp](https://www.pointofsales.fr/fr/applications/mesaj-whatsapp/): Répondez à vos clients depuis BPRO et envoyez-leur leurs factures sur WhatsApp.
+- [Hôtel](https://www.pointofsales.fr/fr/applications/otel/): Un module pour l'hébergement. Demandez une démo pour voir s'il convient à votre hôtel.
+- [Caisse (POS)](https://www.pointofsales.fr/fr/applications/pos/): Vendez sur ordinateur, tablette ou terminal mobile. Scannez les produits, encaissez et imprimez le reçu.
+- [QR MonCash / NatCash](https://www.pointofsales.fr/fr/applications/qr-moncash-natcash/): Le client voit le total et scanne votre QR MonCash ou NatCash pour payer.
+- [Rendez-vous](https://www.pointofsales.fr/fr/applications/randevou/): Notez chaque rendez-vous avec le client, l'heure et l'employé qui le reçoit.
+- [Ressources humaines](https://www.pointofsales.fr/fr/applications/resous-imen/): Dossiers employés, postes, départements, salaires et paie, avec les accès de chacun.
+- [Restaurant](https://www.pointofsales.fr/fr/applications/restoran/): Prenez la commande à table, envoyez-la en cuisine et encaissez dans la même caisse.
+- [Sabotay](https://www.pointofsales.fr/fr/applications/sabotay/): Suivez chaque membre, ses cotisations et ses retraits.
+- [Salon et barbershop](https://www.pointofsales.fr/fr/applications/salon/): Vendez services et produits, suivez chaque coiffeur et ses commissions.
+- [Vente hors ligne](https://www.pointofsales.fr/fr/applications/san-entenet/): Vendez sans internet. Tout se met à jour seul quand la connexion revient.
+- [Signature électronique](https://www.pointofsales.fr/fr/applications/siyati/): Envoyez un lien, la personne signe sur son téléphone, le document signé reste dans BPRO.
+- [Sòl (tour à tour)](https://www.pointofsales.fr/fr/applications/sol/): Créez le groupe, encaissez les mains, voyez qui est en retard et payez le pot à la personne dont c'est le tour.
+- [Stock](https://www.pointofsales.fr/fr/applications/stock/): Chaque vente et chaque achat met le stock à jour. Vous voyez les entrées, les sorties et les produits presque épuisés.
+- [Tableau de bord personnalisé](https://www.pointofsales.fr/fr/applications/tablo-bo/): Choisissez les chiffres que vous voulez voir en ouvrant BPRO.
+- [Tableurs](https://www.pointofsales.fr/fr/applications/tablo-kalkil/): Faites vos calculs et vos listes sans sortir de BPRO.
+- [Transferts d'argent](https://www.pointofsales.fr/fr/applications/transfe-lajan/): Dépôt, retrait, transfert ou recharge. Les frais se calculent, le client reçoit son reçu, et vous voyez le solde de chaque compte.
+
+## Business types (Kreyòl)
+- [Lojisyèl antrepriz sèvis Ayiti](https://www.pointofsales.fr/biznis/antrepriz-sevis.html): Devi, fakti, kont kliyan, prezans ak depans pou antrepriz sèvis ann Ayiti.
+- [Lojisyèl magazen aparèy menaje Ayiti](https://www.pointofsales.fr/biznis/aparey-menaje.html): Stock aparèy, lavant a kredi, livrezon ak rapò pou magazen aparèy menaje ann Ayiti.
+- [BPRO POS pou Auto parts](https://www.pointofsales.fr/biznis/auto-parts.html): BPRO POS pou Auto parts: Rechèch pyès, pri acha ak pri vant, founisè.
+- [Lojisyèl ba ak lounge Ayiti](https://www.pointofsales.fr/biznis/ba-lounge.html): Kòmand sou tab, tikè, stock bwason ak rapò pa sèvè. Lojisyèl kès pou ba ak lounge ann Ayiti.
+- [BPRO POS pou Barbershop ak salon](https://www.pointofsales.fr/biznis/barbershop-salon.html): BPRO POS pou Barbershop ak salon: Vann sèvis ak pwodwi, komisyon anplwaye.
+- [Lojisyèl magazen pou bèt Ayiti](https://www.pointofsales.fr/biznis/bet.html): Manje pa sak oswa pa kilo, aksesswa, dat ekspirasyon ak kliyan fidèl pou magazen bèt ann Ayiti.
+- [Lojisyèl bijouteri Ayiti](https://www.pointofsales.fr/biznis/bijou.html): Chak bijou gen etikèt ak tras, peman an plizyè fwa ak aksè kontwole pou bijouteri ann Ayiti.
+- [Lojisyèl bouchri Ayiti](https://www.pointofsales.fr/biznis/bouchri.html): Vann pa kilo, swiv stock vyann, kredi restoran kliyan ak rapò jounen an.
+- [BPRO POS pou Boutik ak market](https://www.pointofsales.fr/biznis/boutik-market.html): BPRO POS pou Boutik ak market: Fè lavant, eskane pwodwi, enprime resi, verifye stock.
+- [Lojisyèl brikabrak ak pèpè Ayiti](https://www.pointofsales.fr/biznis/brikabrak.html): Atik inik, pri diferan, lavant a kredi. Kès ak stock pou brikabrak ak pèpè ann Ayiti.
+- [BPRO POS pou Depo ak distribitè](https://www.pointofsales.fr/biznis/depo.html): BPRO POS pou Depo ak distribitè: Pake, demi-kès, kès, vant an gwo, livrezon.
+- [Lojisyèl dray klin ak lavandri Ayiti | BPRO POS](https://www.pointofsales.fr/biznis/dray-klin.html): Pri pa atik, resi nimewote, kont kliyan ak depans pou dray klin ak lavandri ann Ayiti.
+- [Lojisyèl magazen espò Ayiti](https://www.pointofsales.fr/biznis/espo.html): Mayo, soulye ak ekipman pa gwosè, kès rapid ak kòmand WhatsApp pou magazen espò ann Ayiti.
+- [BPRO POS pou Famasi](https://www.pointofsales.fr/biznis/famasi.html): BPRO POS pou Famasi: Rechèch pwodwi, dat ekspirasyon, lavant, fakti.
+- [Lojisyèl fast food Ayiti](https://www.pointofsales.fr/biznis/fast-food.html): Kès rapid, tikè kizin, kòmand WhatsApp ak livrezon pou fast food ann Ayiti.
+- [BPRO POS pou Garaj ak repair shop](https://www.pointofsales.fr/biznis/garaj-repair.html): BPRO POS pou Garaj ak repair shop: Anrejistre reparasyon, swiv estati travay, pyès.
+- [BPRO POS pou Gym](https://www.pointofsales.fr/biznis/gym.html): BPRO POS pou Gym: Manm, abònman, peman, prezans.
+- [Lojisyèl magazen jwèt Ayiti](https://www.pointofsales.fr/biznis/jwet.html): Kès rapid, stock ak kòmand WhatsApp pou magazen jwèt ann Ayiti, pare pou Nwèl.
+- [Lojisyèl kafe ak coffee shop Ayiti](https://www.pointofsales.fr/biznis/kafe.html): Kès rapid, meni, stock engredyan ak kòmand WhatsApp pou kafe ann Ayiti.
+- [BPRO POS pou Klinik](https://www.pointofsales.fr/biznis/klinik.html): BPRO POS pou Klinik: Fakti, pasyan, peman, rapò.
+- [Lojisyèl magazen kosmetik Ayiti | BPRO POS](https://www.pointofsales.fr/biznis/kosmetik.html): Plizyè santèn pwodwi, koulè, dat ekspirasyon. Kès, stock ak kòmand WhatsApp pou magazen bote ann Ayiti.
+- [Lojisyèl lavaj machin Ayiti](https://www.pointofsales.fr/biznis/lavaj-machin.html): Chak machin ki lave anrejistre epi peye. Kès, sèvis ak pri fiks, depans ak rapò pou lavaj machin ann Ayiti.
+- [BPRO POS pou Manufacturing](https://www.pointofsales.fr/biznis/manufacturing.html): BPRO POS pou Manufacturing: Recipes, matyè premyè, pwodiksyon, depans.
+- [Lojisyèl magazen mèb Ayiti](https://www.pointofsales.fr/biznis/meb.html): Stock mèb, avans, peman an plizyè fwa ak livrezon pou magazen mèb ann Ayiti.
+- [Lojisyèl antrepriz netwayaj Ayiti](https://www.pointofsales.fr/biznis/netwayaj.html): Fakti, kont kliyan, prezans ajan ak depans pou antrepriz netwayaj ann Ayiti.
+- [Lojisyèl optisyen Ayiti](https://www.pointofsales.fr/biznis/optisyen.html): Stock ankadreman, avans, kont kliyan ak acha vè pou optisyen ann Ayiti.
+- [Lojisyèl papetri ak libreri Ayiti](https://www.pointofsales.fr/biznis/papeteri.html): Plizyè milye atik, rantre lekòl ak lavant an gwo bay lekòl. Kès ak stock pou papetri ann Ayiti.
+- [Lojisyèl parafamasi Ayiti](https://www.pointofsales.fr/biznis/parafamasi.html): Kès, stock, dat ekspirasyon ak kòmand WhatsApp pou parafamasi ann Ayiti.
+- [BPRO POS pou Patisri](https://www.pointofsales.fr/biznis/patisri.html): BPRO POS pou Patisri: Vann gato ak pastèz, jesyon resèt, stock engredyan, kòmand avans.
+- [Lojisyèl pizzeria Ayiti](https://www.pointofsales.fr/biznis/pizzeria.html): Kòmand nan kontwa ak sou WhatsApp, tikè kizin, livrezon ak stock pou pizzeria ann Ayiti.
+- [Lojisyèl fakti plonbye ak elektrisyen Ayiti | BPRO POS](https://www.pointofsales.fr/biznis/plonbye-elektrisyen.html): Devi, fakti, stock materyèl ak prezans teknisyen pou plonbye ak elektrisyen ann Ayiti.
+- [BPRO POS pou Quincaillerie](https://www.pointofsales.fr/biznis/quincaillerie.html): BPRO POS pou Quincaillerie: Barcode, vant an gwo ak an detay, kredi kliyan.
+- [BPRO POS pou Magazen rad ak tenis](https://www.pointofsales.fr/biznis/rad-tenis.html): BPRO POS pou Magazen rad ak tenis: Size, koulè, modèl, stock, lavant.
+- [Lojisyèl reparasyon aparèy menaje Ayiti | BPRO POS](https://www.pointofsales.fr/biznis/reparasyon-aparey.html): Fich reparasyon, estati, pyès ak fakti pou atelye reparasyon aparèy ann Ayiti.
+- [Lojisyèl reparasyon telefòn Ayiti](https://www.pointofsales.fr/biznis/reparasyon-telefon.html): Fich reparasyon, estati, pyès ak peman. Lojisyèl pou atelye reparasyon telefòn ak òdinatè ann Ayiti.
+- [BPRO POS pou Restoran](https://www.pointofsales.fr/biznis/restoran.html): BPRO POS pou Restoran: Pran kòmand, jesyon tab, voye kòmand nan kwizin.
+- [Lojisyèl magazen soulye Ayiti](https://www.pointofsales.fr/biznis/soulye.html): Stock pa modèl, koulè ak nimewo, kès rapid ak kòmand WhatsApp pou magazen soulye ann Ayiti.
+- [Lojisyèl tayè ak koutiryè Ayiti](https://www.pointofsales.fr/biznis/tay.html): Kòmand, avans, stock twal ak kont kliyan pou tayè ak koutiryè ann Ayiti.
+- [Lojisyèl boutik telefòn Ayiti](https://www.pointofsales.fr/biznis/telefon.html): Konnen kote chak telefòn ye, ki aksesswa ki rete, ak kiyès ki dwe w. Kès, stock ak rapò pou boutik telefòn ann Ayiti.
+- [Lojisyèl twalèt bèt Ayiti](https://www.pointofsales.fr/biznis/twalet-bet.html): Sèvis ak pri fiks, lavant pwodwi, kont kliyan ak rapò pou salon twalèt bèt ann Ayiti.
+
+## Comparisons
+- [BPRO POS konpare ak lòt lojisyèl: QuickBooks, Odoo, Square, Toast…](https://www.pointofsales.fr/konpare/): Kijan BPRO POS konpare ak QuickBooks, Odoo, ERPNext, Square, Lightspeed, Zoho One, Shopify POS, Loyverse, Toast ak Dolibarr pou yon biznis ann Ayiti.
+- [QuickBooks oswa BPRO POS? Konparezon onèt pou biznis ann Ayiti](https://www.pointofsales.fr/konpare/quickbooks-vs-bpro-pos/): QuickBooks Online se yon lojisyèl kontablite fèt pou Etazini. BPRO POS se yon kès, yon stock ak yon kontablite fèt pou Ayiti: goud ak dola, MonCash, NatCash, san entènèt. Diferans yo, liy pa liy.
+- [Odoo oswa BPRO POS? Konparezon onèt pou biznis ann Ayiti](https://www.pointofsales.fr/konpare/odoo-vs-bpro-pos/): Odoo se yon gwo ERP open source ak plizyè milye aplikasyon. BPRO POS se yon kès, yon stock ak yon jesyon ki pare pou Ayiti: MonCash, NatCash, pewòl Ayiti, enstalasyon an Kreyòl. Diferans yo, liy pa liy.
+- [BPRO POS comparé aux autres logiciels : QuickBooks, Odoo, Square, Toast…](https://www.pointofsales.fr/fr/comparer/): Comment BPRO POS se compare à QuickBooks, Odoo, ERPNext, Square, Lightspeed, Zoho One, Shopify POS, Loyverse, Toast et Dolibarr pour une entreprise en Haïti.
+
+## Guides by trade and need (French and English)
+- [Appliance repair shop software in Haiti | BPRO POS](https://www.pointofsales.fr/appliance-repair-software-haiti/): Repair tickets, status, parts and invoices for appliance repair shops in Haiti.
+- [Appliance store POS system in Haiti](https://www.pointofsales.fr/appliance-store-pos-system-haiti/): Appliance stock, installment sales, delivery and reports for appliance stores in Haiti.
+- [Asset management software in Haiti](https://www.pointofsales.fr/asset-management-software-haiti/): Computers, phones, vehicles, tools: assign each asset to an employee, track it and get it back.
+- [Bar POS system in Haiti](https://www.pointofsales.fr/bar-pos-system-haiti/): Table orders, bar tickets, drink inventory and sales by server. The POS system for bars and lounges in Haiti.
+- [Beauty store POS system in Haiti | BPRO POS](https://www.pointofsales.fr/beauty-store-pos-system-haiti/): Hundreds of products, shades and expiry dates. POS, inventory and WhatsApp orders for beauty and cosmetics stores in Haiti.
+- [Boutique en ligne en Haïti reliée à votre caisse | BPRO POS](https://www.pointofsales.fr/boutique-en-ligne-haiti/): Reliez votre site WooCommerce à BPRO : mêmes produits, un seul stock, et les commandes en ligne arrivent dans votre caisse.
+- [Butcher shop POS system in Haiti](https://www.pointofsales.fr/butcher-pos-system-haiti/): Sell by the kilo, track meat stock, restaurant customers on credit and daily reports. POS for butcher shops in Haiti.
+- [Coffee shop POS system in Haiti](https://www.pointofsales.fr/cafe-pos-system-haiti/): Fast checkout, menu, ingredient stock and WhatsApp orders for cafés and coffee shops in Haiti.
+- [Caisse enregistreuse en Haïti](https://www.pointofsales.fr/caisse-enregistreuse-haiti/): Caisse enregistreuse pour les entreprises en Haïti : écran tactile, scanner, tiroir-caisse, reçus, ouverture et clôture de caisse, rapport par caissier.
+- [Car wash software in Haiti](https://www.pointofsales.fr/car-wash-software-haiti/): Every car washed is recorded and paid. POS, fixed-price services, expenses and reports for car washes in Haiti.
+- [Cash Register in Haiti: Scanner, Drawer, Receipts | BPRO POS](https://www.pointofsales.fr/cash-register-haiti/): A cash register system for businesses in Haiti: barcode scanner, cash drawer, receipts, opening and closing the register, and a report for each cashier.
+- [Cleaning business software in Haiti](https://www.pointofsales.fr/cleaning-business-software-haiti/): Invoices, customer accounts, staff attendance and expenses for cleaning companies in Haiti.
+- [Plumber and electrician invoicing software in Haiti | BPRO POS](https://www.pointofsales.fr/contractor-software-haiti/): Quotes, invoices, materials stock and technician attendance for plumbers and electricians in Haiti.
+- [CRM software in Haiti](https://www.pointofsales.fr/crm-software-haiti/): Track leads from first contact to sale: leads, follow-ups, campaigns and reports.
+- [Customer credit tracking software in Haiti | BPRO POS](https://www.pointofsales.fr/customer-credit-software-haiti/): Know who owes you, how much and since when. Credit sales, partial payments and customer balances in BPRO.
+- [Delivery management software in Haiti | BPRO POS](https://www.pointofsales.fr/delivery-management-software-haiti/): Ordered, packed, shipped, delivered: track each delivery by driver, with payment and delivery note.
+- [Employee attendance software in Haiti](https://www.pointofsales.fr/employee-attendance-software-haiti/): ID cards, NFC card or QR code clock-in, absences and monthly attendance history.
+- [ERP software in Haiti](https://www.pointofsales.fr/erp-software-haiti/): BPRO POS is ERP and business management software for Haiti: POS, inventory, purchasing, invoicing, accounting, HR, CRM and reports in one system.
+- [Business expense tracking software in Haiti | BPRO POS](https://www.pointofsales.fr/expense-tracking-software-haiti/): Rent, electricity, salaries, transport: every expense by category and location, deducted from your profit.
+- [Fast food POS system in Haiti](https://www.pointofsales.fr/fast-food-pos-system-haiti/): Fast checkout, kitchen tickets, WhatsApp orders and delivery for fast food restaurants in Haiti.
+- [Furniture store POS system in Haiti](https://www.pointofsales.fr/furniture-pos-system-haiti/): Furniture stock, deposits, installment payments and delivery for furniture stores in Haiti.
+- [Inventory Management Software in Haiti | BPRO POS](https://www.pointofsales.fr/inventory-management-software-haiti/): Inventory management software for businesses in Haiti: real-time stock, alerts, stock value, adjustments, transfers between locations and barcode labels.
+- [Jewelry store POS system in Haiti | BPRO POS](https://www.pointofsales.fr/jewelry-pos-system-haiti/): Every piece labeled and tracked, installment payments and controlled access for jewelry stores in Haiti.
+- [Laundry and dry cleaning software in Haiti | BPRO POS](https://www.pointofsales.fr/laundry-software-haiti/): Prices per item, numbered receipts, customer accounts and expenses for laundries and dry cleaners in Haiti.
+- [Logiciel de gestion des achats et fournisseurs en Haïti | BPRO POS](https://www.pointofsales.fr/logiciel-achats-fournisseurs-haiti/): Bons de commande, réception de marchandise, paiements et dettes fournisseurs, retours et étiquettes. Contrôlez vos achats.
+- [Logiciel animalerie en Haïti](https://www.pointofsales.fr/logiciel-animalerie-haiti/): Nourriture au sac ou au kilo, accessoires, dates d'expiration et clients fidèles pour animaleries en Haïti.
+- [Logiciel pour pièces auto (auto parts) en Haïti | BPRO POS](https://www.pointofsales.fr/logiciel-auto-parts-haiti/): Logiciel de gestion pour magasin de pièces auto en Haïti : recherche de pièces, prix d'achat et de vente, inventaire, fournisseurs et crédit client.
+- [Logiciel bar et lounge en Haïti](https://www.pointofsales.fr/logiciel-bar-lounge-haiti/): Commandes à table, tickets, stock des boissons et rapport par serveur. Le logiciel de caisse pour bars et lounges en Haïti. Installation et formation incluses.
+- [Logiciel pour barbershop en Haïti](https://www.pointofsales.fr/logiciel-barbershop-haiti/): Logiciel de caisse pour barbershop en Haïti : services et produits, commission de chaque barbier, clients, dépenses et rapports.
+- [Logiciel bijouterie en Haïti](https://www.pointofsales.fr/logiciel-bijouterie-haiti/): Chaque bijou étiqueté et suivi, paiements en plusieurs fois et accès contrôlés pour bijouteries en Haïti.
+- [Logiciel boucherie en Haïti](https://www.pointofsales.fr/logiciel-boucherie-haiti/): Vente au kilo, stock de viande, crédit des restaurants clients et rapports du jour. Le logiciel de caisse pour boucheries en Haïti.
+- [Logiciel pour boutique en Haïti](https://www.pointofsales.fr/logiciel-boutique-haiti/): Logiciel de caisse et de gestion pour boutique en Haïti : ventes, stock, crédit client, catalogue WhatsApp et rapports. Simple, en créole et en français.
+- [Logiciel pour magasin de vêtements et chaussures en Haïti | BPRO POS](https://www.pointofsales.fr/logiciel-boutique-vetements-haiti/): Logiciel de caisse pour magasin de vêtements et chaussures en Haïti : tailles, couleurs, modèles, stock, code-barres et rapports de ventes.
+- [Logiciel bric-à-brac en Haïti](https://www.pointofsales.fr/logiciel-bric-a-brac-haiti/): Articles uniques, prix variés, ventes à crédit. Caisse et stock pour bric-à-brac, pèpè et magasins de seconde main en Haïti.
+- [Logiciel café et coffee shop en Haïti](https://www.pointofsales.fr/logiciel-cafe-haiti/): Caisse rapide, menu, stock des ingrédients et commandes WhatsApp pour cafés et coffee shops en Haïti.
+- [Logiciel de gestion pour clinique en Haïti](https://www.pointofsales.fr/logiciel-clinique-haiti/): Logiciel de gestion pour clinique et centre médical en Haïti : facturation des consultations et examens, pharmacie interne, paiements, patients et rapports.
+- [Commandes WhatsApp et catalogue QR pour entreprises en Haïti | BPRO POS](https://www.pointofsales.fr/logiciel-commande-whatsapp-haiti/): Vos clients voient vos produits, choisissent et commandent sur WhatsApp. La commande arrive dans BPRO avec l'adresse de livraison.
+- [Logiciel de comptabilité en Haïti](https://www.pointofsales.fr/logiciel-comptabilite-haiti/): Logiciel de comptabilité et de gestion comptable en Haïti : plan comptable, opérations comptables, budget, balance de vérification, grand livre et bilan.
+- [Logiciel magasin cosmétiques en Haïti | BPRO POS](https://www.pointofsales.fr/logiciel-cosmetiques-haiti/): Des centaines de produits, des teintes, des dates d'expiration. Caisse, stock et commandes WhatsApp pour magasins de beauté en Haïti.
+- [Logiciel couture et tailleur en Haïti](https://www.pointofsales.fr/logiciel-couture-haiti/): Commandes, acomptes, stock de tissus et comptes clients pour couturiers et tailleurs en Haïti.
+- [Logiciel de gestion du crédit client en Haïti | BPRO POS](https://www.pointofsales.fr/logiciel-credit-client-haiti/): Sachez qui vous doit, combien, et depuis quand. Ventes à crédit, paiements partiels et soldes clients dans BPRO.
+- [Logiciel CRM en Haïti](https://www.pointofsales.fr/logiciel-crm-haiti/): Suivez vos prospects du premier contact jusqu'à la vente : leads, relances, campagnes et rapports.
+- [Logiciel pour dépôt et distributeur en Haïti](https://www.pointofsales.fr/logiciel-depot-haiti/): Logiciel de gestion pour dépôt et distributeur en Haïti : vente en gros, plusieurs dépôts, transferts de stock, achats, crédit client et livraisons.
+- [Logiciel de devis et factures en Haïti | BPRO POS](https://www.pointofsales.fr/logiciel-devis-haiti/): Préparez des devis, transformez-les en ventes, suivez ce qui est payé, dû ou partiel, avec retours et remises.
+- [Logiciel de gestion d'école en Haïti](https://www.pointofsales.fr/logiciel-ecole-haiti/): Logiciel de gestion scolaire en Haïti (plan BPRO EDUCATION) : élèves et professeurs, classes, paiement de la scolarité, notes et bulletins, rapports.
+- [Logiciel magasin électroménager en Haïti](https://www.pointofsales.fr/logiciel-electromenager-haiti/): Stock des appareils, ventes à crédit, livraison et rapports pour magasins d'électroménager en Haïti.
+- [Logiciel entreprise de nettoyage en Haïti](https://www.pointofsales.fr/logiciel-entreprise-nettoyage-haiti/): Factures, comptes clients, pointage des agents et dépenses pour entreprises de nettoyage en Haïti.
+- [Logiciel entreprise de services en Haïti](https://www.pointofsales.fr/logiciel-entreprise-services-haiti/): Devis, factures, comptes clients, pointage et dépenses pour entreprises de services en Haïti : plomberie, électricité, nettoyage, maintenance.
+- [Logiciel ERP en Haïti](https://www.pointofsales.fr/logiciel-erp-haiti/): BPRO POS est un logiciel ERP et de gestion d'entreprise pour Haïti : caisse, stock, achats, facturation, comptabilité, RH, CRM et rapports dans un seul système.
+- [Logiciel de gestion de production en Haïti](https://www.pointofsales.fr/logiciel-fabrication-haiti/): Logiciel pour entreprise de fabrication en Haïti : recettes, matières premières, production, coût de revient, stock et ventes.
+- [Logiciel de facturation en Haïti](https://www.pointofsales.fr/logiciel-facturation-haiti/): Logiciel de facturation en Haïti : factures et reçus professionnels, devis, ventes à crédit, paiements MonCash, NatCash, carte et espèces, notifications WhatsApp.
+- [Logiciel fast-food en Haïti](https://www.pointofsales.fr/logiciel-fast-food-haiti/): Caisse rapide, tickets cuisine, commandes WhatsApp et livraison pour fast-foods en Haïti.
+- [Logiciel pour garage et atelier de réparation en Haïti | BPRO POS](https://www.pointofsales.fr/logiciel-garage-haiti/): Logiciel de gestion pour garage et atelier de réparation en Haïti : réparations, suivi des travaux, pièces, factures, clients et paiements.
+- [Logiciel de gestion des actifs en Haïti](https://www.pointofsales.fr/logiciel-gestion-actifs-haiti/): Ordinateurs, téléphones, véhicules, outils : attribuez chaque actif à un employé, suivez-le et récupérez-le.
+- [Logiciel de gestion des dépenses d'entreprise en Haïti | BPRO POS](https://www.pointofsales.fr/logiciel-gestion-depenses-haiti/): Loyer, électricité, salaires, transport : chaque dépense par catégorie et par site, déduite de votre bénéfice.
+- [Logiciel de gestion de projets et tâches en Haïti | BPRO POS](https://www.pointofsales.fr/logiciel-gestion-projets-haiti/): Assignez les tâches, suivez l'avancement des projets, programmez des rappels et échangez des messages dans le système.
+- [Logiciel de gestion des réparations en Haïti](https://www.pointofsales.fr/logiciel-gestion-reparations-haiti/): Fiche de réparation par appareil ou véhicule, statut du travail, pièces sorties du stock et facture service plus pièces.
+- [Logiciel de gestion de stock et d'inventaire en Haïti | BPRO POS](https://www.pointofsales.fr/logiciel-gestion-stock-haiti/): Logiciel de gestion de stock et d'inventaire en Haïti : stock en temps réel, alertes, rapport de stock, ajustements, transferts, achats et étiquettes code-barres.
+- [Logiciel de gestion de gym en Haïti](https://www.pointofsales.fr/logiciel-gym-haiti/): Logiciel pour gym et salle de sport en Haïti : membres, forfaits, abonnements, paiements, présences avec QR check-in, cours et vente de produits.
+- [Logiciel lavage auto en Haïti](https://www.pointofsales.fr/logiciel-lavage-auto-haiti/): Chaque voiture lavée est enregistrée et payée. Caisse, services à prix fixes, dépenses et rapports pour car wash en Haïti.
+- [Logiciel de gestion des livraisons en Haïti | BPRO POS](https://www.pointofsales.fr/logiciel-livraison-haiti/): Commandé, emballé, expédié, livré : suivez chaque livraison par livreur, avec le paiement et le bon de livraison.
+- [Logiciel magasin de chaussures en Haïti](https://www.pointofsales.fr/logiciel-magasin-chaussures-haiti/): Stock par modèle, couleur et pointure, caisse rapide et commandes WhatsApp pour magasins de chaussures en Haïti.
+- [Logiciel magasin de jouets en Haïti](https://www.pointofsales.fr/logiciel-magasin-jouets-haiti/): Caisse rapide, stock et commandes WhatsApp pour magasins de jouets en Haïti, prêts pour Noël et la rentrée.
+- [Logiciel magasin de meubles en Haïti](https://www.pointofsales.fr/logiciel-magasin-meubles-haiti/): Stock des meubles, acomptes, paiements en plusieurs fois et livraison pour magasins de meubles en Haïti.
+- [Logiciel magasin de sport en Haïti](https://www.pointofsales.fr/logiciel-magasin-sport-haiti/): Maillots, chaussures et équipements par taille, caisse rapide et commandes WhatsApp pour magasins de sport en Haïti.
+- [Logiciel magasin téléphone en Haïti](https://www.pointofsales.fr/logiciel-magasin-telephone-haiti/): Suivez chaque téléphone, chaque accessoire et chaque crédit client. Caisse, stock et rapports pour boutiques de téléphones en Haïti. Installation et formation incluses.
+- [Logiciel pour gérer plusieurs boutiques en Haïti | BPRO POS](https://www.pointofsales.fr/logiciel-multi-boutiques-haiti/): Stock, ventes et employés de chaque boutique et dépôt sur un seul écran. Transferts entre boutiques et rapports par lieu.
+- [Logiciel opticien en Haïti](https://www.pointofsales.fr/logiciel-opticien-haiti/): Stock de montures, acomptes, comptes clients et achats de verres pour opticiens en Haïti.
+- [Logiciel papeterie et librairie en Haïti](https://www.pointofsales.fr/logiciel-papeterie-haiti/): Des milliers d'articles, la rentrée scolaire et les ventes en gros aux écoles. Caisse et stock pour papeteries et librairies en Haïti.
+- [Logiciel parapharmacie en Haïti](https://www.pointofsales.fr/logiciel-parapharmacie-haiti/): Caisse, stock, dates d'expiration et commandes WhatsApp pour parapharmacies en Haïti.
+- [Logiciel pour pâtisserie et boulangerie en Haïti | BPRO POS](https://www.pointofsales.fr/logiciel-patisserie-haiti/): Logiciel de gestion pour pâtisserie en Haïti : ventes, commandes à l'avance, recettes, stock d'ingrédients, catalogue WhatsApp et coût de revient.
+- [Logiciel pour pharmacie en Haïti](https://www.pointofsales.fr/logiciel-pharmacie-haiti/): Logiciel de gestion de pharmacie en Haïti : POS pharmacie, stock, dates d'expiration, factures, fournisseurs et crédit client. Installation et formation incluses.
+- [Logiciel pizzeria en Haïti](https://www.pointofsales.fr/logiciel-pizzeria-haiti/): Commandes au comptoir et sur WhatsApp, ticket cuisine, livraison et stock des ingrédients pour pizzerias en Haïti.
+- [Logiciel facturation plombier et électricien en Haïti | BPRO POS](https://www.pointofsales.fr/logiciel-plombier-electricien-haiti/): Devis, factures, stock du matériel et pointage des techniciens pour plombiers et électriciens en Haïti.
+- [Logiciel de pointage des employés en Haïti](https://www.pointofsales.fr/logiciel-pointage-employes-haiti/): Carte d'identification, pointage par carte NFC ou code QR, absences et historique de présence par mois.
+- [Logiciel pressing et laverie en Haïti](https://www.pointofsales.fr/logiciel-pressing-laverie-haiti/): Prix par article, reçu numéroté, comptes clients et dépenses pour pressings et laveries en Haïti.
+- [Logiciel pour quincaillerie en Haïti](https://www.pointofsales.fr/logiciel-quincaillerie-haiti/): Logiciel de gestion pour quincaillerie en Haïti : milliers d'articles, vente en gros et au détail, code-barres, crédit client, inventaire et fournisseurs.
+- [Rapports de ventes et de bénéfices pour entreprises en Haïti | BPRO POS](https://www.pointofsales.fr/logiciel-rapports-ventes-haiti/): Ventes du jour, dépenses, stock et bénéfice après dépenses, par site, par produit et par employé. Décidez avec des chiffres.
+- [Logiciel réparation électroménager en Haïti](https://www.pointofsales.fr/logiciel-reparation-electromenager-haiti/): Fiches de réparation, statut, pièces et factures pour ateliers de réparation d'électroménager en Haïti.
+- [Logiciel réparation téléphone en Haïti](https://www.pointofsales.fr/logiciel-reparation-telephone-haiti/): Fiche de réparation, statut, pièces et paiement. Le logiciel pour ateliers de réparation de téléphones et d'ordinateurs en Haïti.
+- [Logiciel RH et paie en Haïti](https://www.pointofsales.fr/logiciel-ressources-humaines-haiti/): Logiciel de gestion des ressources humaines en Haïti : congés, présences et pointage, paie, vacances, départements, fonctions et objectifs de vente.
+- [Logiciel pour restaurant en Haïti](https://www.pointofsales.fr/logiciel-restaurant-haiti/): Logiciel de caisse pour restaurant en Haïti : prise de commande, tables, serveurs, envoi en cuisine, livraison, menu QR sur WhatsApp et rapports.
+- [Logiciel pour salon de beauté en Haïti](https://www.pointofsales.fr/logiciel-salon-beaute-haiti/): Logiciel de caisse et de gestion pour salon de beauté en Haïti : services, produits, commissions des coiffeuses, clientes, stock et rapports.
+- [Logiciel de caisse pour supermarché en Haïti | BPRO POS](https://www.pointofsales.fr/logiciel-supermarche-haiti/): Logiciel de caisse pour supermarché et minimarket en Haïti : code-barres, caisse rapide, stock, inventaire, plusieurs caisses et rapports. POS avec installation.
+- [Logiciel toilettage animaux en Haïti](https://www.pointofsales.fr/logiciel-toilettage-haiti/): Services à prix fixes, vente de produits, comptes clients et rapports pour salons de toilettage en Haïti.
+- [Machine POS en Haïti](https://www.pointofsales.fr/machine-pos-haiti/): Quatre machines POS BPRO, du Mobile 7 avec imprimante intégrée au POS Fixe 15,6 pouces. Payées une fois, prêtes à vendre.
+- [Multi-store POS for businesses in Haiti | BPRO POS](https://www.pointofsales.fr/multi-store-pos-haiti/): Stock, sales and staff for every store and warehouse on one screen. Transfers between stores and reports by location.
+- [Online store in Haiti connected to your POS | BPRO POS](https://www.pointofsales.fr/online-store-haiti/): Connect your WooCommerce site to BPRO: same products, one stock, and online orders land in your register.
+- [Optical store POS system in Haiti](https://www.pointofsales.fr/optical-pos-system-haiti/): Frame inventory, deposits, customer accounts and lens purchasing for optical stores in Haiti.
+- [Parapharmacy POS system in Haiti](https://www.pointofsales.fr/parapharmacy-pos-system-haiti/): POS, inventory, expiry dates and WhatsApp orders for parapharmacies in Haiti.
+- [Pet grooming software in Haiti](https://www.pointofsales.fr/pet-grooming-software-haiti/): Fixed-price services, product sales, customer accounts and reports for pet groomers in Haiti.
+- [Pet store POS system in Haiti](https://www.pointofsales.fr/pet-store-pos-system-haiti/): Food by the bag or kilo, accessories, expiry dates and loyal customers for pet stores in Haiti.
+- [Pharmacy POS System in Haiti](https://www.pointofsales.fr/pharmacy-pos-system-haiti/): Pharmacy POS and management software in Haiti: find any medicine in seconds, track expiry dates, stock alerts, suppliers, receipts, MonCash and NatCash.
+- [Phone repair shop software in Haiti](https://www.pointofsales.fr/phone-repair-software-haiti/): Repair tickets, status, parts and payment. Software for phone and computer repair shops in Haiti.
+- [Phone store POS system in Haiti](https://www.pointofsales.fr/phone-store-pos-system-haiti/): Track every phone, every accessory and every customer who owes you. POS, inventory and reports for phone and electronics stores in Haiti.
+- [Pizzeria POS system in Haiti](https://www.pointofsales.fr/pizzeria-pos-system-haiti/): Counter and WhatsApp orders, kitchen tickets, delivery and ingredient stock for pizzerias in Haiti.
+- [POS Machine in Haiti](https://www.pointofsales.fr/pos-machine-haiti/): POS machines for businesses in Haiti: Android and Windows terminals with built-in printers, scanner and cash drawer ports, BPRO POS installed. From $250.
+- [POS System in Haiti](https://www.pointofsales.fr/pos-system-haiti/): Point of sale system for businesses in Haiti: sales, stock, barcodes, receipts, MonCash and NatCash. POS machines from $250. Support in Kreyòl and French.
+- [POS System Price in Haiti 2026](https://www.pointofsales.fr/pos-system-price-haiti/): How much a POS system costs in Haiti in 2026: BPRO POS plans from 15,000 HTG a year, POS machines from $250 paid once, setup and training included.
+- [Purchasing and supplier management software in Haiti | BPRO POS](https://www.pointofsales.fr/purchasing-software-haiti/): Purchase orders, receiving, supplier payments and debt, returns and labels.
+- [Quote and invoice software in Haiti | BPRO POS](https://www.pointofsales.fr/quote-software-haiti/): Prepare quotes, turn them into sales, track what's paid, due or partial, with returns and discounts.
+- [Repair shop software in Haiti](https://www.pointofsales.fr/repair-shop-software-haiti/): A repair ticket per device or vehicle, job status, parts taken from stock and one invoice for service and parts.
+- [Restaurant POS System in Haiti](https://www.pointofsales.fr/restaurant-pos-system-haiti/): Restaurant POS system in Haiti: tables, waiters, kitchen order tickets, takeaway and delivery, QR menu on WhatsApp, MonCash and NatCash.
+- [Retail POS System in Haiti](https://www.pointofsales.fr/retail-pos-system-haiti/): Retail POS system for shops, mini-markets and supermarkets in Haiti: barcode checkout, real-time stock, promotions, several registers, MonCash and NatCash.
+- [Sales and profit reports for businesses in Haiti | BPRO POS](https://www.pointofsales.fr/sales-reports-software-haiti/): Daily sales, expenses, stock and profit after expenses, by location, product and employee.
+- [Service business software in Haiti](https://www.pointofsales.fr/service-business-software-haiti/): Quotes, invoices, customer accounts, attendance and expenses for service businesses in Haiti: plumbing, electrical, cleaning, maintenance.
+- [Shoe store POS system in Haiti](https://www.pointofsales.fr/shoe-store-pos-system-haiti/): Stock by model, color and size, fast checkout and WhatsApp orders for shoe stores in Haiti.
+- [Sporting goods POS system in Haiti](https://www.pointofsales.fr/sports-store-pos-system-haiti/): Jerseys, shoes and equipment by size, fast checkout and WhatsApp orders for sports stores in Haiti.
+- [Stationery store POS system in Haiti | BPRO POS](https://www.pointofsales.fr/stationery-pos-system-haiti/): Thousands of items, back-to-school rush and bulk sales to schools. POS and inventory for stationery and bookstores in Haiti.
+- [Tailor shop software in Haiti](https://www.pointofsales.fr/tailor-software-haiti/): Orders, deposits, fabric stock and customer accounts for tailors and dressmakers in Haiti.
+- [Project and task management software in Haiti | BPRO POS](https://www.pointofsales.fr/task-management-software-haiti/): Assign tasks, track project progress, set reminders and message your team inside the system.
+- [Thrift store POS system in Haiti | BPRO POS](https://www.pointofsales.fr/thrift-store-pos-system-haiti/): One-of-a-kind items, varied prices, credit sales. POS and inventory for thrift and second-hand stores in Haiti.
+- [Toy store POS system in Haiti](https://www.pointofsales.fr/toy-store-pos-system-haiti/): Fast checkout, inventory and WhatsApp orders for toy stores in Haiti, ready for Christmas.
+- [WhatsApp ordering and QR catalogue for businesses in Haiti | BPRO POS](https://www.pointofsales.fr/whatsapp-ordering-software-haiti/): Customers browse your products, choose and order on WhatsApp. The order lands in BPRO with the delivery address.
+
+## Optional
+- [Kijan BPRO POS mache](https://www.pointofsales.fr/kijan-bpro-pos-mache/): Gade kijan BPRO POS mache nan yon sèl videyo 3 minit: kreye kont, peye abònman, ajoute pwodwi, ajoute itilizatè, vann an 2 etap, vann sou WhatsApp ak Katalòg QR. Ak eksplikasyon ekri etap pa etap.
+- [Comment fonctionne BPRO POS](https://www.pointofsales.fr/comment-fonctionne-bpro-pos/): Voyez comment fonctionne BPRO POS, le logiciel de gestion et de caisse en Haïti, en une vidéo de 3 minutes : compte, abonnement, produits, utilisateurs, vente en 2 étapes, vente WhatsApp avec le catalogue QR. Explications écrites étape par étape.
+- [Videyo BPRO POS](https://www.pointofsales.fr/videyo/): Tout videyo BPRO POS: fim konplè, leson kout, gid pou chak meni ak yon fim pou chak tip biznis.
+- [Tutoriels BPro POS](https://www.pointofsales.fr/tutoriels/): Tout tutoriels BPro POS: 64 videyo kout an fransè, etap pa etap sou yon vrè kont. Kès, pwodwi, stock, kliyan, rapò, barbershop, miltisèvis.
+- [Tip biznis](https://www.pointofsales.fr/tip-biznis/): BPRO POS pou boutik, famasi, quincaillerie, auto parts, restoran, salon, gym, garaj, patisri, depo, klinik ak lekòl ann Ayiti.

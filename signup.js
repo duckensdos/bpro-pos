@@ -413,6 +413,13 @@
       const a = e.target.closest('[data-signup]');
       if (!a || typeof dlg.showModal !== 'function') return;
       e.preventDefault();
+      // 2026-12-26: paid online (MonCash, NatCash, card) in the app: the account opens by itself, no proof on WhatsApp.
+      // The app has no EDUCATION plan: that one keeps this form. Publish only once MonCash / NatCash is on in the app.
+      const plan = a.dataset.plan || '';
+      if (plan !== 'education') {
+        location.href = 'https://app.pointofsales.fr/eseye' + (plan ? '?plan=' + encodeURIComponent(plan) : '');
+        return;
+      }
       open(a.dataset);
     });
     dlg.querySelector('.su__close').addEventListener('click', () => dlg.close());

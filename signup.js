@@ -36,7 +36,38 @@
 
   // Kreyòl by default; French on pages with <html lang="fr">.
   const FR = (document.documentElement.lang || '').toLowerCase().startsWith('fr');
-  const L = FR ? {
+  const EN = (document.documentElement.lang || '').toLowerCase().startsWith('en');
+  const L = EN ? {
+    title: 'Create my BPRO account', count: (i, n) => `Step ${i} of ${n}`,
+    planQ: 'Which plan do you want?', planD: { start: '1 location · the essentials', business: 'Several locations and users', corporate: 'Unlimited branches, API', education: 'Schools and training centers' },
+    pop: 'Most popular', perYear: 'HTG / year',
+    types: ['Shop and supermarket', 'Pharmacy', 'Hardware store', 'Auto parts', 'Restaurant', 'Barbershop and salon',
+      'Gym', 'Clothing and shoes', 'Garage and repair shop', 'Manufacturing', 'Pastry shop', 'Clinic', 'Warehouse', 'School'],
+    tipQ: 'What type of business do you have?', tipH: 'Write it any way you like.', tipPh: 'Example: shop, restaurant, pharmacy…',
+    bizQ: 'What is your business called?', bizPh: 'Example: Boutique Belle Espérance',
+    adrQ: 'What is the business address?', adrPh: 'Example: Delmas 33, Port-au-Prince',
+    contactQ: 'How do we reach you?', contactH: 'We will send your access to these contacts.',
+    nameL: 'Full name', emailL: 'Email', telL: 'Phone / WhatsApp', namePh: 'Example: Marie Joseph', emailPh: 'you@example.com', telPh: '+509 3X XX XXXX',
+    payQ: 'Pay for your plan', total: 'Total to pay', change: 'Change',
+    method: 'Payment method', bank: 'Unibank transfer', htg: 'Gourdes', usd: 'Dollars', code: 'Merchant code', holder: 'Name',
+    scan: 'Scan the QR code or send to the number.',
+    howT: 'How it works', how: (amt) => [`Send <b>${amt}</b> with the method you picked.`, 'Take a screenshot of the receipt.', 'Click the green button and attach the screenshot in WhatsApp.'],
+    send: 'I have paid: send the proof on WhatsApp',
+    tiles: { moncash: ['MonCash', 'QR or number, from your phone'], natcash: ['NatCash', 'QR or merchant code'],
+      zelle: ['Zelle', 'In dollars, from the US'], bank: ['Unibank', 'Transfer in HTG or USD'],
+      code: ['I have an activation code', 'Already have a code? Enter it here'] },
+    zelleL: 'Zelle (email)', zelleHint: 'Send the payment in dollars to this Zelle address.',
+    zelleHow: (amt) => [`Send <b>${amt}</b> by Zelle to the address above.`, 'Take a screenshot of the receipt.', 'Click the green button and attach the screenshot in WhatsApp.'],
+    codeL: 'Activation code', codePh: 'Example: BPRO-XXXX', codeHint: 'The code replaces the payment. We check it, then activate your account.',
+    codeHow: ['Enter your activation code.', 'Click the green button: the code goes to WhatsApp with your details.', 'Once checked, we activate your account.'],
+    sendCode: 'Send my code on WhatsApp', errCode: 'Enter your activation code.',
+    fine: 'Your account is activated once we have checked the payment. Setup, training and hardware are charged separately.',
+    doneQ: (n) => `Thank you${n ? ', ' + n : ''}!`, done: 'In WhatsApp, attach the payment screenshot and send the message. Once checked, we send your access by WhatsApp and email.',
+    reopen: 'Reopen WhatsApp', close: 'Close',
+    next: 'Continue', back: '← Back',
+    errChoice: 'Pick an answer.', errEmpty: 'Please answer this question.', errTel: 'Enter a valid number.', errEmail: 'Enter a valid email.', errName: 'Enter your full name.',
+    msg: { hi: 'Hello BPRO, I have paid for my plan. Please activate my account.', plan: 'Plan', amount: 'Amount', method: 'Payment', name: 'Name', email: 'Email', tel: 'Phone', biz: 'Business', tip: 'Type of business', adr: 'Address', proof: '(I am attaching the payment screenshot.)', code: 'Activation code', hiCode: 'Hello BPRO, I have an activation code. Please activate my account.' },
+  } : FR ? {
     title: 'Créer mon compte BPRO', count: (i, n) => `Étape ${i} sur ${n}`,
     planQ: 'Quel plan voulez-vous ?', planD: { start: '1 site · l\'essentiel', business: 'Plusieurs sites et utilisateurs', corporate: 'Succursales illimitées, API', education: 'Écoles et centres de formation' },
     pop: 'Le plus populaire', perYear: 'HTG / an',
@@ -104,7 +135,7 @@
     return s ? new URL('assets/pay/', s).href : '/assets/pay/';
   })();
   const fmt = (n) => n.toLocaleString(FR ? 'fr-FR' : 'en-US').replace(/ | /g, FR ? ' ' : ',');
-  const gdes = (n) => `${fmt(n)} ${FR ? 'HTG' : 'GDES'}`;
+  const gdes = (n) => `${fmt(n)} ${FR || EN ? 'HTG' : 'GDES'}`;
 
   const css = `
   .su { width: min(34rem, calc(100vw - 24px)); max-height: calc(100dvh - 24px); margin: auto; padding: 0; border: 1px solid rgba(242,244,241,.16);

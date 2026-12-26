@@ -7,6 +7,7 @@
 (function () {
   var box = document.querySelector('.assist[data-lang]'); if (!box) return;
   var FR = box.dataset.lang === 'fr';
+  var EN = box.dataset.lang === 'en', ENT = {"boutik-market": "Shop and supermarket", "famasi": "Pharmacy", "quincaillerie": "Hardware store", "auto-parts": "Auto parts", "restoran": "Restaurant", "barbershop-salon": "Barbershop and salon", "gym": "Gym", "rad-tenis": "Clothing and shoes", "garaj-repair": "Garage and repair shop", "manufacturing": "Manufacturing", "patisri": "Pastry shop", "depo": "Warehouse and distributor", "klinik": "Clinic", "otel": "Hotel", "miltiservis": "Multiservices", "location-machin": "Car rental", "imobilye": "Real estate agency", "asirans": "Insurance", "ajans-maketing": "Marketing and service agency", "biwo-pwofesyonel": "Professional office (accountant, lawyer, consultant)", "konstriksyon": "Construction and home services", "ajans-vwayaj": "Travel agency", "other": "Other"}, ENM = {"woocommerce": "Online sales (WooCommerce)", "kontablite": "Accounting", "crm": "CRM: customers and leads", "resous-imen": "Human resources and payroll", "prezans": "Employee attendance", "pwoje": "Projects and tasks", "asistan-ai": "AI assistant", "aktif": "Assets (vehicles, equipment)", "fabrikasyon": "Manufacturing", "reparasyon": "Repairs", "gym": "Gym memberships", "otel": "Hotel rooms"};
   var RATE = 137, PRICE = { start: 15000, business: 50000, corporate: 250000 }, WA = '50943830148';
   var BASE = ['pos', 'lavant', 'fakti', 'livrezon', 'stock', 'founise', 'depans', 'rapo', 'kliyan', 'katalog-qr', 'kommand-whatsapp'];
   // key, recommended modules, Kreyòl, French, emoji, keywords (lowercase, no accents)
@@ -50,7 +51,24 @@
     ['gym', 'Abònman gym', 'Abonnements gym', 'abonman abonnement membre manm'],
     ['otel', 'Chanm otèl', 'Chambres d\'hôtel', 'chanm chambre reservation rezevasyon']
   ];
-  var L = FR ? {
+  var L = EN ? {
+    eyebrow: 'Setup assistant', title: 'Describe your business. We pick everything for you.',
+    sub: 'Write what you do in a few words. The assistant picks the type of business, the apps and the plan, asks 2 or 3 questions, then you pay and start.',
+    ph: 'Example: I have a pharmacy in Delmas, 2 checkouts and 4 employees…', send: 'Send', you: 'You', bot: 'BPRO',
+    ex: ['Pharmacy with 2 checkouts', 'Restaurant with delivery', 'Real estate agency', 'Clothing shop with online sales'],
+    found: function (t) { return 'Got it: <b>' + t + '</b>. A few questions to set up your account.'; },
+    notFound: 'I did not quite recognize your activity. Pick the closest one:',
+    qLoc: 'How many points of sale (stores, branches) do you have?', locs: [['1', 1], ['2 or 3', 3], ['4 to 10', 10], ['More than 10', 11]],
+    qUsr: 'How many people will use the system?', usrs: [['1 to 5', 5], ['6 to 20', 20], ['21 to 50', 50], ['More than 50', 51]],
+    qApps: 'Here are the apps I suggest. Untick the ones you don\'t need, then confirm.', confirm: 'Confirm', ok: 'All good',
+    base: 'Always included: checkout (POS), sales, invoices, stock, purchases, expenses, customers, reports, QR catalog, WhatsApp orders.',
+    sum: 'Your setup', type: 'Activity', loc: 'Points of sale', usr: 'Users', apps: 'Extra apps', none: 'none',
+    plan: 'Plan', perYear: 'HTG / year', perMonth: 'HTG / month', usd: function (n) { return '≈ $' + n + ' USD / year'; },
+    quote: 'Extra modules are priced on request: we give you the exact price on WhatsApp.',
+    pay: 'Pay and create my account', payH: 'Pay by MonCash, NatCash, Zelle, Unibank or activation code. Your account is activated once we have checked the payment.',
+    wa: 'Ask a question on WhatsApp', restart: 'Start over', edit: 'Change',
+    waHi: 'Hello BPRO POS, here is my setup:', waDesc: 'My description'
+  } : FR ? {
     eyebrow: 'Assistant de configuration', title: 'Décrivez votre entreprise. On choisit tout pour vous.',
     sub: 'Écrivez en quelques mots ce que vous faites. L\'assistant choisit le type d\'entreprise, les applications et le plan, vous pose 2 ou 3 questions, puis vous payez et commencez.',
     ph: 'Exemple : J\'ai une pharmacie à Delmas avec 2 caisses et 4 employés…', send: 'Envoyer', you: 'Vous', bot: 'BPRO',
@@ -86,8 +104,8 @@
     waHi: 'Bonjou BPRO POS, men konfigirasyon mwen:', waDesc: 'Deskripsyon mwen'
   };
   var fmt = function (n) { return Math.round(n).toLocaleString(FR ? 'fr-FR' : 'en-US').replace(/ | /g, FR ? ' ' : ','); };
-  var tName = function (t) { return FR ? t[3] : t[2]; };
-  var mName = function (m) { return FR ? m[2] : m[1]; };
+  var tName = function (t) { return EN ? ENT[t[0]] : FR ? t[3] : t[2]; };
+  var mName = function (m) { return EN ? ENM[m[0]] : FR ? m[2] : m[1]; };
   var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
   var norm = function (s) { return ' ' + s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, ' ') + ' '; };
   var NUM = { un: 1, une: 1, yon: 1, one: 1, de: 2, deux: 2, two: 2, twa: 3, trois: 3, three: 3, kat: 4, quatre: 4, four: 4, senk: 5, cinq: 5, five: 5,

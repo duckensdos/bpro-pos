@@ -9,6 +9,7 @@
 (function () {
   var box = document.querySelector('.calc[data-lang]'); if (!box) return;
   var FR = box.dataset.lang === 'fr';
+  var EN = box.dataset.lang === 'en', ENT = {"boutik-market": "Shop and supermarket", "famasi": "Pharmacy", "quincaillerie": "Hardware store", "auto-parts": "Auto parts", "restoran": "Restaurant", "barbershop-salon": "Barbershop and salon", "gym": "Gym", "rad-tenis": "Clothing and shoes", "garaj-repair": "Garage and repair shop", "manufacturing": "Manufacturing", "patisri": "Pastry shop", "depo": "Warehouse and distributor", "klinik": "Clinic", "otel": "Hotel", "miltiservis": "Multiservices", "location-machin": "Car rental", "imobilye": "Real estate agency", "asirans": "Insurance", "ajans-maketing": "Marketing and service agency", "biwo-pwofesyonel": "Professional office (accountant, lawyer, consultant)", "konstriksyon": "Construction and home services", "ajans-vwayaj": "Travel agency", "other": "Other"}, ENM = {"woocommerce": "WooCommerce", "kontablite": "Accounting", "crm": "CRM", "resous-imen": "HR and payroll", "prezans": "Attendance", "pwoje": "Projects and tasks", "asistan-ai": "AI assistant", "aktif": "Assets", "fabrikasyon": "Manufacturing", "reparasyon": "Repairs", "gym": "Gym", "otel": "Hotel"};
   var RATE = 137, PRICE = { start: 15000, business: 50000, corporate: 250000 };
   var BASE = ['pos', 'lavant', 'fakti', 'livrezon', 'stock', 'founise', 'depans', 'rapo', 'kliyan', 'katalog-qr', 'kommand-whatsapp'];
   // [site key, recommended modules, Kreyòl, French] — same list and keys as /eseye and /fr/essayer
@@ -43,7 +44,19 @@
     ['pwoje', 'Pwojè ak travay', 'Projets et tâches'], ['aktif', 'Aktif', 'Gestion des actifs'], ['fabrikasyon', 'Fabrikasyon', 'Fabrication'],
     ['reparasyon', 'Reparasyon', 'Réparations'], ['gym', 'Gym', 'Gym'], ['otel', 'Otèl', 'Hôtel']
   ];
-  var L = FR ? {
+  var L = EN ? {
+    eyebrow: 'Calculator', title: 'How much does it cost for what I want?', sub: 'Pick your activity, locations, users and apps. The price updates right away.',
+    act: 'Your activity', loc: 'Points of sale (locations)', usr: 'Users', apps: 'Extra apps', base: 'Already included in every account: checkout (POS), sales, invoices, stock, purchases, expenses, customers, reports, QR catalog, WhatsApp orders.',
+    bill: 'Payment', year: 'Yearly', month: 'Monthly', reset: 'Reset', perMonth: 'HTG / month', billedYear: function (n) { return 'You pay ' + n + ' HTG per year'; },
+    quote: 'On request', monthNote: function (n) { return 'Monthly payment has no published price yet. Yearly, that is ' + n + ' HTG / month.'; },
+    plan: 'Suggested plan', detail: 'Details per year', partBase: 'START base plan (1 location, 5 users)',
+    partVol: function (p) { return 'Several locations / more than 5 users (' + p + ')'; }, partVolBig: 'More than 50 users (CORPORATE)',
+    partWoo: 'Website / WooCommerce (CORPORATE)', partMods: function (l) { return 'Modules: ' + l; }, incl: 'Included', total: 'Total per year',
+    cta: 'Create my account with this setup', wa: 'Ask for the exact price on WhatsApp',
+    fine: 'Prices published on this site. "On request" = no published price yet: we give it to you on WhatsApp. Optional hardware, one-time payment.',
+    waHi: 'Hello BPRO POS, I would like a price for this setup:', waAct: 'Activity', waLoc: 'Locations', waUsr: 'Users', waApps: 'Extra apps', waBill: 'Payment', none: 'none',
+    unit: 'HTG', usd: function (n) { return '≈ $' + n + ' USD / month'; }, cnt: function (n) { return n + ' chosen'; }
+  } : FR ? {
     eyebrow: 'Calculateur', title: 'Combien ça coûte pour ce que je veux ?', sub: 'Choisissez votre activité, vos points de vente, vos utilisateurs et vos applications. Le prix se met à jour tout de suite.',
     act: 'Votre activité', loc: 'Points de vente', usr: 'Utilisateurs', apps: 'Applications en plus', base: 'Déjà inclus dans tous les comptes : caisse (POS), ventes, factures, stock, achats, dépenses, clients, rapports, catalogue QR, commandes WhatsApp.',
     bill: 'Paiement', year: 'Annuel', month: 'Mensuel', reset: 'Réinitialiser', perMonth: 'HTG / mois', billedYear: function (n) { return 'Payé ' + n + ' HTG par an'; },
@@ -70,7 +83,7 @@
   };
   var DEF = { type: 'boutik-market', loc: 1, usr: 1, bill: 'year' };
   var fmt = function (n) { return Math.round(n).toLocaleString(FR ? 'fr-FR' : 'en-US').replace(/ | /g, FR ? ' ' : ','); };
-  var nm = function (row) { return FR ? row[3] : row[2]; };
+  var nm = function (row) { return EN ? ENT[row[0]] : FR ? row[3] : row[2]; };
   var uid = 'calc' + Math.random().toString(36).slice(2, 7);
 
   function range(id, label, max, val) {
@@ -85,7 +98,7 @@
         TYPES.map(function (t) { return '<option value="' + t[0] + '">' + nm(t) + '</option>'; }).join('') + '</select></div>' +
       range('loc', L.loc, 20, 1) + range('usr', L.usr, 60, 1) +
       '<fieldset class="calc__f"><legend>' + L.apps + ' <small class="calc__cnt"></small></legend><div class="calc__chips">' +
-        MODS.map(function (m) { return '<label class="calc__chip"><input type="checkbox" name="mod" value="' + m[0] + '"><span>' + (FR ? m[2] : m[1]) + '</span></label>'; }).join('') +
+        MODS.map(function (m) { return '<label class="calc__chip"><input type="checkbox" name="mod" value="' + m[0] + '"><span>' + (EN ? ENM[m[0]] : FR ? m[2] : m[1]) + '</span></label>'; }).join('') +
       '</div><p class="calc__base">' + L.base + '</p></fieldset>' +
       '<fieldset class="calc__f"><legend>' + L.bill + '</legend><div class="calc__seg">' +
         '<label><input type="radio" name="bill" value="year" checked><span>' + L.year + '</span></label>' +

@@ -1,4 +1,4 @@
-/* /demo/ : 3 questions, then the sample shop of the visitor's trade. Nothing is stored or sent by this page.
+/* /demo/ : 3 questions, then the sample shop of the visitor's trade. The answers go to /api/demo-lead/ (CRM of Brullend Solutions) when the visitor asks for the demo.
    Link for an ad: /demo/?metye=restaurant opens the last question with the trade already chosen. */
 (function () {
   var D = window.DEMO, f = document.getElementById('f'), root = document.documentElement;
@@ -6,6 +6,14 @@
   var nx = document.getElementById('nx'), bk = document.getElementById('bk'), imgs = document.querySelectorAll('.bg img'), at = 1, cur = 0, shown = 'boutique';
   function val(n) { var e = f.querySelector('input[name=' + n + ']:checked'); return e ? e.value : ''; }
   function biz() { return f.b.value.trim(); }
+  function telOk() { var n = f.tel.value.replace(/\D/g, '').length; return n >= 8 && n <= 15; }
+  var sent = '', got = '';
+  function lead() { // once per set of answers; a failure never blocks the demo
+    var k = val('t'), j = JSON.stringify({ name: biz(), phone: f.tel.value.trim(), key: k, trade: D.shops[k][2], locations: f.n.value, lang: root.lang, site: f.site.value });
+    if (j === sent) return;
+    sent = j;
+    fetch('/api/demo-lead/', { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json' }, body: j }).then(function (r) { if (r.ok) got = j; else sent = ''; }).catch(function () { sent = ''; });
+  }
   function fill(s, o) { return s.replace(/\{(\w)\}/g, function (_, k) { return o[k]; }); }
   function bg(k) {
     if (k === shown) return;
@@ -34,7 +42,7 @@
     if (focus) { var t = n === 3 ? f.b : document.getElementById('q' + n); t.focus({ preventScroll: true }); window.scrollTo(0, 0); }
   }
   // What a step needs before it can open; also keeps the browser's own back and forward buttons safe.
-  function ready(n) { return n < 2 || (val('g') && (n < 3 || (val('t') && (n < 4 || biz())))); }
+  function ready(n) { return n < 2 || (val('g') && (n < 3 || (val('t') && (n < 4 || (biz() && telOk()))))); }
   function go(n) { history.pushState({ s: n }, ''); show(n, true); }
   f.addEventListener('change', function (e) {
     er.textContent = '';
@@ -45,12 +53,21 @@
     }
     if (e.target.name === 't') bg(e.target.value);
   });
-  f.b.addEventListener('input', function () { er.textContent = ''; });
+  f.addEventListener('input', function () { er.textContent = ''; });
   f.addEventListener('submit', function (e) {
     e.preventDefault();
     if (at > 3) return;
-    if (!ready(at + 1)) { er.textContent = at === 3 ? D.e3 : D.e1; if (at === 3) f.b.focus(); return; }
+    if (!ready(at + 1)) { er.textContent = at < 3 ? D.e1 : biz() ? D.et : D.e3; if (at === 3) (biz() ? f.tel : f.b).focus(); return; }
+    if (at === 3) lead();
     go(at + 1);
+  });
+  // The demo asks everybody for the same form: these answers are handed over, so nothing is asked twice and the shop of the chosen trade opens.
+  document.getElementById('op').addEventListener('click', function (e) {
+    e.preventDefault();
+    var o = document.createElement('form'), v = { name: biz(), phone: f.tel.value.trim(), locations: f.n.value, lang: root.lang, via: got && got === sent ? 'site' : 'demo' }; // not received by the CRM: the demo sends it
+    o.method = 'POST'; o.action = this.href; o.hidden = true;
+    for (var k in v) { var i = document.createElement('input'); i.type = 'hidden'; i.name = k; i.value = v[k]; o.appendChild(i); }
+    document.body.appendChild(o); o.submit(); o.remove();
   });
   bk.addEventListener('click', function () { go(at === 4 ? 1 : at - 1); });
   window.addEventListener('popstate', function (e) { var n = (e.state && e.state.s) || 1; while (!ready(n)) n--; show(n, true); });

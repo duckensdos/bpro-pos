@@ -1,0 +1,14 @@
+/* French home: extra search sections (12/26) */
+.ho-s{list-style:none;counter-reset:h;display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin:40px 0 0;padding:0}
+.ho-s li{counter-increment:h;background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:8px}
+.ho-s li:before{content:counter(h);width:30px;height:30px;border-radius:50%;background:var(--green-d);color:#fff;font-weight:700;font-size:15px;display:grid;place-items:center}
+.ho-s b{font-size:16.5px;line-height:1.3}.ho-s span,.ho-g span{color:#5a6472;font-size:15px;line-height:1.5}
+.ho-g{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px}
+.ho-g a{border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:5px;background:#fff;transition:border-color .15s}
+.ho-g a:hover,.ho-c a:hover{border-color:var(--green-d)}.ho-g b{font-size:16.5px}
+.ho-c{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:34px}
+.ho-c a{border:1px solid var(--line);border-radius:999px;padding:11px 18px;font-size:15.5px;background:#fff}
+.hv h1{text-wrap:balance}
+.ho-g+.more,.ho-s+.more,.ho-c+.more{text-align:center;margin-top:28px}.sec .sub{text-wrap:pretty}
+@media(max-width:1000px){.ho-s,.ho-g{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.ho-s,.ho-g{grid-template-columns:1fr}.ho-s li{display:grid;grid-template-columns:30px 1fr;column-gap:14px}.ho-s li:before{grid-row:1/3}}

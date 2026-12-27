@@ -263,3 +263,19 @@ Contact: WhatsApp +509 4383 0148, support@pointofsales.fr. Sign-up: https://www.
 - [Videyo BPRO POS](https://www.pointofsales.fr/videyo/): Tout videyo BPRO POS: fim konplè, leson kout, gid pou chak meni ak yon fim pou chak tip biznis.
 - [Tutoriels BPro POS](https://www.pointofsales.fr/tutoriels/): Tout tutoriels BPro POS: 64 videyo kout an fransè, etap pa etap sou yon vrè kont. Kès, pwodwi, stock, kliyan, rapò, barbershop, miltisèvis.
 - [Tip biznis](https://www.pointofsales.fr/tip-biznis/): BPRO POS pou boutik, famasi, quincaillerie, auto parts, restoran, salon, gym, garaj, patisri, depo, klinik ak lekòl ann Ayiti.
+
+## Comparisons and guides (2026-12-26)
+- [BPRO POS vs Odoo: which one for a business in Haiti?](https://www.pointofsales.fr/en/compare/odoo-vs-bpro-pos/): Odoo can do almost everything. BPRO is already set up for Haiti: gourdes, MonCash, and payroll with ONA, OFATMA and IRI.
+- [BPRO POS vs QuickBooks: which one for a business in Haiti?](https://www.pointofsales.fr/en/compare/quickbooks-vs-bpro-pos/): If your company files taxes in the US, keep QuickBooks. If you sell in Haiti, BPRO starts where your money comes in: at the checkout.
+- [BPRO POS vs Loyverse: which one for a business in Haiti?](https://www.pointofsales.fr/en/compare/loyverse-vs-bpro-pos/): Loyverse is good for starting with zero gourdes. BPRO takes over when the business has staff, debts and accounts to follow.
+- [BPRO POS vs Sage 50: which one for a business in Haiti?](https://www.pointofsales.fr/en/compare/sage-vs-bpro-pos/): If your accountant already works on Sage, keep Sage. If you want a checkout, stock and accounts that work together, take BPRO.
+- [BPRO POS vs Zoho One: which one for a business in Haiti?](https://www.pointofsales.fr/en/compare/zoho-one-vs-bpro-pos/): Zoho One suits an office that works online. BPRO suits a business that sells, with stock and a checkout.
+- [BPRO POS vs ERPNext: which one for a business in Haiti?](https://www.pointofsales.fr/en/compare/erpnext-vs-bpro-pos/): If you have a technician, ERPNext gives you a lot of freedom. If you want to sell tomorrow, take BPRO.
+- [BPRO POS vs Dolibarr: which one for a business in Haiti?](https://www.pointofsales.fr/en/compare/dolibarr-vs-bpro-pos/): Dolibarr is good for quotes and invoices if you can install it. BPRO is good for selling, tracking stock and paying your team in Haiti.
+- [BPRO POS vs Square: which one for a business in Haiti?](https://www.pointofsales.fr/en/compare/square-vs-bpro-pos/): Is your business in Miami or Paris? Look at Square. Is it in Haiti? Square does not process card payments there.
+- [BPRO POS vs Shopify POS: which one for a business in Haiti?](https://www.pointofsales.fr/en/compare/shopify-pos-vs-bpro-pos/): If the website is the heart of your business, look at Shopify. If it is the store, look at BPRO: it also has a QR catalog and WhatsApp orders.
+- [BPRO POS vs Lightspeed: which one for a business in Haiti?](https://www.pointofsales.fr/en/compare/lightspeed-vs-bpro-pos/): Lightspeed is made for larger stores with a dollar budget. BPRO covers the same basic needs, plus payroll, MonCash and support in Kreyòl.
+- [BPRO POS vs Toast: which one for a business in Haiti?](https://www.pointofsales.fr/en/compare/toast-vs-bpro-pos/): Is your restaurant in the US or Canada? Toast is a good choice. Is it in Haiti? BPRO is made for that reality.
+- [Kijan pou louvri yon biznis ann Ayiti: etap yo, pyès yo ak pri yo](https://www.pointofsales.fr/kijan-pou-louvri-yon-biznis-ann-ayiti/)
+- [How to start a business in Haiti: steps, documents and fees](https://www.pointofsales.fr/how-to-start-a-business-in-haiti/)
+- [Comment ouvrir une entreprise en Haïti : étapes, pièces et frais](https://www.pointofsales.fr/ouvrir-une-entreprise-en-haiti/)

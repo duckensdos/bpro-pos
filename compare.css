@@ -14,3 +14,6 @@
 .cp-h .sub{text-wrap:pretty}.cp-ct{justify-content:center;margin-top:34px}
 @media(max-width:1000px){.cp-k,.cp-k.k4,.cp-c{grid-template-columns:1fr 1fr}}
 @media(max-width:620px){.cp-k,.cp-k.k4,.cp-c{grid-template-columns:1fr}.cp-g li{padding-left:52px}}
+/* trade articles */
+.tc-t th:first-child{overflow-wrap:break-word}.tc-t th img{vertical-align:-5px;margin-right:6px;border-radius:5px;display:inline-block}.tc-t .tc-us>*{background:var(--green-l)}@media(min-width:761px){.tc-t{table-layout:fixed;width:100%}.tc-t th:first-child{width:19%}}
+@media(max-width:760px){.tc-t td{min-width:0}.tc-t th:first-child{white-space:normal}}

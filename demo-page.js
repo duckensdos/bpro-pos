@@ -9,10 +9,15 @@
   function telOk() { var n = f.tel.value.replace(/\D/g, '').length; return n >= 8 && n <= 15; }
   var sent = '', got = '';
   function lead() { // once per set of answers; a failure never blocks the demo
-    var k = val('t'), j = JSON.stringify({ name: biz(), phone: f.tel.value.trim(), key: k, trade: D.shops[k][2], locations: f.n.value, lang: root.lang, site: f.site.value });
+    var k = val('t'), o = { name: biz(), phone: f.tel.value.trim(), key: k, trade: D.shops[k][2], locations: f.n.value, lang: root.lang, site: f.site.value }, j = JSON.stringify(o);
     if (j === sent) return;
+    try { // the ad this visitor came from
+      var ad = new URLSearchParams(decodeURIComponent((document.cookie.match(/(?:^|; )bpro_ad=([^;]*)/) || [])[1] || ''));
+      o.utm_campaign = ad.get('utm_campaign') || ''; o.utm_content = ad.get('utm_content') || '';
+    } catch (e) {}
+    o.ref = Date.now().toString(36) + Math.random().toString(36).slice(2, 12); o.at = new Date().toISOString();
     sent = j;
-    fetch('/api/demo-lead/', { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json' }, body: j }).then(function (r) { if (r.ok) got = j; else sent = ''; }).catch(function () { sent = ''; });
+    fetch('/api/demo-lead/', { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(o) }).then(function (r) { if (r.ok) got = j; else sent = ''; }).catch(function () { sent = ''; });
   }
   function fill(s, o) { return s.replace(/\{(\w)\}/g, function (_, k) { return o[k]; }); }
   function bg(k) {
@@ -85,9 +90,13 @@
 // so a sign-up there can be linked to the ad. Nothing is sent from here. (2026-12-30)
 (function(){
   try{
+    // The ad itself (?utm_campaign=…): same 90 days, same reader. The last ad clicked wins.
+    var p=new URLSearchParams(location.search),k=['utm_source','utm_medium','utm_campaign','utm_content','utm_term'],u=[];
+    k.forEach(function(n){var v=(p.get(n)||'').replace(/[\u0000-\u001f\u007f]+/g,' ').trim().slice(0,150); if(v)u.push(n+'='+encodeURIComponent(v));});
+    var ours=/(^|\.)pointofsales\.fr$/.test(location.hostname),tail='; path=/; max-age=7776000; samesite=lax'+(ours?'; domain=.pointofsales.fr':'')+(location.protocol==='https:'?'; secure':'');
+    if(u.length)document.cookie='bpro_ad='+encodeURIComponent(u.join('&'))+tail;
     var id=new URLSearchParams(location.search).get('fbclid'); if(!id||!/^[A-Za-z0-9_.-]{5,500}$/.test(id))return;
     var had=(document.cookie.match(/(?:^|; )_fbc=([^;]*)/)||[])[1]||''; if(had.slice(-id.length-1)==='.'+id)return;
-    var ours=/(^|\.)pointofsales\.fr$/.test(location.hostname);
-    document.cookie='_fbc=fb.1.'+Date.now()+'.'+id+'; path=/; max-age=7776000; samesite=lax'+(ours?'; domain=.pointofsales.fr':'')+(location.protocol==='https:'?'; secure':'');
+    document.cookie='_fbc=fb.1.'+Date.now()+'.'+id+tail;
   }catch(e){}
 })();

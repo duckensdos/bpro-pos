@@ -55,9 +55,13 @@ document.querySelectorAll('.yt').forEach(function(el){
 // so a sign-up there can be linked to the ad. Nothing is sent from here. (2026-12-30)
 (function(){
   try{
+    // The ad itself (?utm_campaign=…): same 90 days, same reader. The last ad clicked wins.
+    var p=new URLSearchParams(location.search),k=['utm_source','utm_medium','utm_campaign','utm_content','utm_term'],u=[];
+    k.forEach(function(n){var v=(p.get(n)||'').replace(/[\u0000-\u001f\u007f]+/g,' ').trim().slice(0,150); if(v)u.push(n+'='+encodeURIComponent(v));});
+    var ours=/(^|\.)pointofsales\.fr$/.test(location.hostname),tail='; path=/; max-age=7776000; samesite=lax'+(ours?'; domain=.pointofsales.fr':'')+(location.protocol==='https:'?'; secure':'');
+    if(u.length)document.cookie='bpro_ad='+encodeURIComponent(u.join('&'))+tail;
     var id=new URLSearchParams(location.search).get('fbclid'); if(!id||!/^[A-Za-z0-9_.-]{5,500}$/.test(id))return;
     var had=(document.cookie.match(/(?:^|; )_fbc=([^;]*)/)||[])[1]||''; if(had.slice(-id.length-1)==='.'+id)return;
-    var ours=/(^|\.)pointofsales\.fr$/.test(location.hostname);
-    document.cookie='_fbc=fb.1.'+Date.now()+'.'+id+'; path=/; max-age=7776000; samesite=lax'+(ours?'; domain=.pointofsales.fr':'')+(location.protocol==='https:'?'; secure':'');
+    document.cookie='_fbc=fb.1.'+Date.now()+'.'+id+tail;
   }catch(e){}
 })();

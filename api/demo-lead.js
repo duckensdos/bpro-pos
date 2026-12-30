@@ -17,13 +17,16 @@ module.exports = async function (req, res) {
   const name = clean(b.name, 60), phone = clean(b.phone, 25), digits = phone.replace(/\D/g, '');
   const trade = clean(b.trade, 60), key = clean(b.key, 20), locations = clean(b.locations, 10), lang = clean(b.lang, 2);
   if (!name || digits.length < 8 || digits.length > 15 || !TR.test(key)) return end(422, false);
+  const campaign = clean(b.utm_campaign, 150), content = clean(b.utm_content, 150), at = clean(b.at, 40);
+  const ref = /^[a-z0-9]{8,40}$/i.test(b.ref) ? String(b.ref) : require('crypto').randomUUID();
   const url = process.env.BPRO_CRM_WEBHOOK || '';
   if (!/^https:\/\/app\.pointofsales\.fr\/crm\/webhook\/in\/[A-Za-z0-9]{40,64}$/.test(url)) return end(503, false);
   try {
     const r = await fetch(url, {
       method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, signal: AbortSignal.timeout(8000),
       body: JSON.stringify({ name, phone, title: `Démo ${trade} : ${name}`, source: 'Page démo pointofsales.fr',
-        notes: `Métier : ${trade}\nPoints de vente : ${locations}\nLangue de la page : ${lang}\nDémo ouverte : https://demo.pointofsales.fr/demo/${key}` }),
+        notes: `Métier : ${trade}${locations ? `\nPoints de vente : ${locations}` : ''}\nLangue de la page : ${lang}\nDémo ouverte : https://demo.pointofsales.fr/demo/${key}${campaign ? `\nCampagne : ${campaign}` : ''}${content ? `\nAnnonce : ${content}` : ''}`,
+        demo: { ref, at, trade, utm_campaign: campaign, utm_content: content } }), // list in Superadmin > Contacts démo
     });
     if (!r.ok) console.error('CRM answered', r.status);
     return end(r.ok ? 200 : 502, r.ok);

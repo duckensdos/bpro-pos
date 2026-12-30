@@ -50,6 +50,7 @@ h2{font-size:18px;font-weight:600;color:var(--ink2);text-align:center;margin:10p
 .wa{margin-top:10px;background:#fff;color:var(--ink);border:1.5px solid var(--line)}.wa svg{color:#1fa855}.wa:hover{border-color:#8fc7a3}
 .go:focus-visible,.wa:focus-visible,.bk:focus-visible,.top a:focus-visible{outline:3px solid #86c99d;outline-offset:2px}
 .bk{display:block;margin:6px auto -8px;min-height:44px;padding:0 18px;border:0;background:none;font:inherit;font-size:15px;font-weight:600;color:var(--ink2);cursor:pointer;border-radius:10px}.bk:hover{color:var(--ink)}
+.sk[hidden]{display:none}
 .fin h1,.fin .er,.fin .dots{display:none}
 .ok{font-size:30px;line-height:1.15;letter-spacing:-.025em;font-weight:800;color:var(--ink);margin:6px 0 10px;overflow-wrap:anywhere;text-wrap:balance}
 .sub{text-align:center;color:var(--ink2);font-size:17px;max-width:540px;margin:0 auto 22px;text-wrap:pretty}

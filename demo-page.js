@@ -3,7 +3,7 @@
 (function () {
   var D = window.DEMO, f = document.getElementById('f'), root = document.documentElement;
   var secs = f.querySelectorAll('[data-s]'), dots = f.querySelector('.dots'), er = document.getElementById('er');
-  var nx = document.getElementById('nx'), bk = document.getElementById('bk'), imgs = document.querySelectorAll('.bg img'), at = 1, cur = 0, shown = 'boutique';
+  var nx = document.getElementById('nx'), bk = document.getElementById('bk'), sk = document.getElementById('sk'), imgs = document.querySelectorAll('.bg img'), at = 1, cur = 0, shown = 'boutique';
   function val(n) { var e = f.querySelector('input[name=' + n + ']:checked'); return e ? e.value : ''; }
   function biz() { return f.b.value.trim(); }
   function telOk() { var n = f.tel.value.replace(/\D/g, '').length; return n >= 8 && n <= 15; }
@@ -36,7 +36,7 @@
     [].forEach.call(dots.children, function (d, i) { d.className = i + 1 === n ? 'on' : i + 1 < n ? 'dn' : ''; });
     dots.setAttribute('aria-label', fill(D.step, { n: Math.min(n, 3) }));
     nx.hidden = n === 4; nx.textContent = n === 3 ? D.see : D.next;
-    bk.hidden = n === 1; bk.textContent = n === 4 ? bk.dataset.again : bk.dataset.back;
+    sk.hidden = n !== 3; bk.hidden = n === 1; bk.textContent = n === 4 ? bk.dataset.again : bk.dataset.back;
     if (n === 4) {
       var k = val('t'), s = D.shops[k];
       document.getElementById('q4').textContent = fill(D.done, { b: biz() });
@@ -67,13 +67,18 @@
     go(at + 1);
   });
   // The demo asks everybody for the same form: these answers are handed over, so nothing is asked twice and the shop of the chosen trade opens.
-  document.getElementById('op').addEventListener('click', function (e) {
-    e.preventDefault();
-    var o = document.createElement('form'), v = { name: biz(), phone: f.tel.value.trim(), locations: f.n.value, lang: root.lang, via: got && got === sent ? 'site' : 'demo' }; // not received by the CRM: the demo sends it
-    o.method = 'POST'; o.action = this.href; o.hidden = true;
+  function open(v) {
+    var o = document.createElement('form');
+    o.method = 'POST'; o.action = 'https://demo.pointofsales.fr/demo/' + val('t'); o.hidden = true;
     for (var k in v) { var i = document.createElement('input'); i.type = 'hidden'; i.name = k; i.value = v[k]; o.appendChild(i); }
     document.body.appendChild(o); o.submit(); o.remove();
+  }
+  document.getElementById('op').addEventListener('click', function (e) {
+    e.preventDefault();
+    open({ name: biz(), phone: f.tel.value.trim(), locations: f.n.value, lang: root.lang, via: got && got === sent ? 'site' : 'demo' }); // not received by the CRM: the demo sends it
   });
+  // « Passer cette étape » (2026-12-30): straight to the sample shop, nothing saved and nothing sent to the CRM
+  sk.addEventListener('click', function () { if (val('t')) open({ passer: '1' }); });
   bk.addEventListener('click', function () { go(at === 4 ? 1 : at - 1); });
   window.addEventListener('popstate', function (e) { var n = (e.state && e.state.s) || 1; while (!ready(n)) n--; show(n, true); });
   var q = new URLSearchParams(location.search).get('metye'), first = 1;

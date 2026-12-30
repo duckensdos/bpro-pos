@@ -80,3 +80,14 @@
   history.replaceState({ s: first }, '');
   show(first, false);
 })();
+
+// Someone who came from a Facebook ad (?fbclid=…): remembered 90 days in Meta's own cookie, shared with app.pointofsales.fr,
+// so a sign-up there can be linked to the ad. Nothing is sent from here. (2026-12-30)
+(function(){
+  try{
+    var id=new URLSearchParams(location.search).get('fbclid'); if(!id||!/^[A-Za-z0-9_.-]{5,500}$/.test(id))return;
+    var had=(document.cookie.match(/(?:^|; )_fbc=([^;]*)/)||[])[1]||''; if(had.slice(-id.length-1)==='.'+id)return;
+    var ours=/(^|\.)pointofsales\.fr$/.test(location.hostname);
+    document.cookie='_fbc=fb.1.'+Date.now()+'.'+id+'; path=/; max-age=7776000; samesite=lax'+(ours?'; domain=.pointofsales.fr':'')+(location.protocol==='https:'?'; secure':'');
+  }catch(e){}
+})();

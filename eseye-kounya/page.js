@@ -2,9 +2,9 @@
 (function(){
   var $=function(s){return document.querySelector(s)},all=function(s){return [].slice.call(document.querySelectorAll(s))};
   var APP='https://app.pointofsales.fr/eseye';
-  // name, sign-up key (?type=), demo key, price shown on the live sign-up (checked 2026-12-30)
+  // name, sign-up key (?type=), demo key, price shown on the live sign-up (all 15,000 since 2026-12-30)
   var T=[['Boutik','rad-tenis','boutique',15000],['Market','boutik-market','market',15000],['Famasi','famasi','pharmacie',15000],['Restoran','restoran','restaurant',15000],
-    ['Quincaillerie','quincaillerie','quincaillerie',15000],['Pyès machin','auto-parts','autoparts',20000],['Garaj','garaj-repair','garage',20000],['Salon ak barbershop','barbershop-salon','beaute',15000],
+    ['Quincaillerie','quincaillerie','quincaillerie',15000],['Pyès machin','auto-parts','autoparts',15000],['Garaj','garaj-repair','garage',15000],['Salon ak barbershop','barbershop-salon','beaute',15000],
     ['Gym','gym','gym',15000],['Patisri','patisri','patisserie',15000],['Depo','depo','depot',15000],['Lòt biznis','other','services',15000]];
   // what the owner gets, per trade
   var R={"boutique": "Konnen sou ki pwodwi ou fè pwofi.", "market": "Achte anvan etajè a vid.", "pharmacie": "Vann medikaman yo anvan yo ekspire.", "restaurant": "Voye kòmand yo dirèk nan kizin nan.", "quincaillerie": "Jwenn pri chak atik touswit.", "autoparts": "Jwenn pyès la touswit nan depo a.", "garage": "Fakti chak pyès ak tout mendèv ou.", "beaute": "Konnen konbyen chak moun nan ekip la fè.", "gym": "Wè ki manm ki peye, ki manm ki poko.", "patisserie": "Konnen konbyen chak gato koute w.", "depot": "Vann pa kès oswa pa boutèy. Stock la swiv.", "services": "Swiv vant, kredi ak depans yon sèl kote."};

@@ -11,59 +11,86 @@
 <meta property="og:image" content="https://www.pointofsales.fr/assets/og/bpro-pos-kr.jpg"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/mark.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@100..125,400..700&family=Onest:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/site.css">
 <link rel="stylesheet" href="/home-till.css?v=1226u">
-<link rel="stylesheet" href="/eseye-kounya/page.css?v=1230k">
+<link rel="stylesheet" href="/eseye-kounya/page.css?v=1231d">
 </head>
 <body class="ek">
-<header><div class="wrap nav">
+<header><div class="nav">
   <a class="logo" href="/" aria-label="BPRO POS"><img src="/assets/logo.webp" alt="Point of sales · BPRO POS" width="200" height="42"></a>
-  <div class="right"><a class="tel" href="tel:+50943830148">Rele 4383 0148</a><a class="btn btn-go" data-go href="https://app.pointofsales.fr/eseye">Peye epi louvri kès mwen jodi a</a></div>
+  <nav aria-label="Paj la"><a href="#biznis">Biznis ou</a><a href="#pri">Pri</a><a href="#peye">Kijan pou peye</a><a data-demo href="/demo/">Demo</a></nav>
+  <div class="right"><a class="tel" href="tel:+50943830148">Rele 4383 0148</a><a class="btn btn-go " data-go href="https://app.pointofsales.fr/eseye">Louvri kès mwen <svg class="ar" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M3 10h13M11 4.5 16.5 10 11 15.5" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></div>
 </div></header>
 <main>
 
-<section class="top"><div class="wrap">
-  <div class="top-h">
-    <div><h1>Pou <span class="pd">41</span> goud pa jou,<br>ou konnen tout sa k ap pase nan biznis ou.</h1>
-    <p class="lead">Mwens pase yon kous machin Delmas. Vant, stock, kredi, depans: tout sou telefòn ou.</p></div>
-    <div class="buy"><a class="btn btn-go" data-go href="https://app.pointofsales.fr/eseye">Peye epi louvri kès mwen jodi a</a><small><span class="pr">15,000</span> goud pou tout ane a. NatCash oswa kat.</small></div>
-  </div>
+<section class="top" id="top"><svg class="flow" id="flow" aria-hidden="true"></svg><div class="wrap">
+  <p class="chip w"><b><span class="pr">15,000</span> goud</b> pou tout ane a</p>
+  <h1>Pou <em><span class="pd">41</span> goud pa jou</em>,<br>ou konnen tout sa&nbsp;k&nbsp;ap pase nan biznis&nbsp;ou.</h1>
+  <p class="chips"><span class="chip">Mwens pase yon kous machin Delmas</span><span class="chip">NatCash oswa kat</span></p>
+  <div class="buy" id="buy"><label class="sr" for="bz">Ki biznis ou genyen?</label><select id="bz"><option value="">Ki biznis ou genyen?</option></select><a class="btn btn-go " data-go href="https://app.pointofsales.fr/eseye">Peye epi louvri kès mwen jodi a <svg class="ar" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M3 10h13M11 4.5 16.5 10 11 15.5" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></div>
   <p class="know">Ou vle konnen si l bon pou ou anvan ou kòmanse? <a data-demo href="/demo/">Klike la pou itilize demo nou an</a></p>
-  <p class="test">Teste kès la. Klike sou yon pwodwi, epi peze Espèces.</p>
-  <div class="hv-try"><div id="till" data-lang="kr" data-href="https://app.pointofsales.fr/eseye"><noscript><img src="/assets/ekran-kes-2.webp" width="1600" height="900" alt="Ekran kès BPRO POS"></noscript></div></div>
-  <div class="after" id="after" hidden role="status"><p>Se fasil konsa. Kounye a, fè l ak pwodwi pa w.</p><a class="btn btn-go" data-go href="https://app.pointofsales.fr/eseye">Peye epi louvri kès mwen jodi a</a></div>
+  <p class="lead">Vant, stock, kredi, depans: tout sou telefòn ou.</p>
 </div></section>
 
-<section class="deal"><div class="wrap deal-g">
-  <div><h2>Men sa ou jwenn.</h2>
-    <p class="price"><span id="dp">15,000</span><small>goud pa ane</small></p>
-    <p class="same">Yon sèl peman pou tout ane a.</p>
-    <p class="calm">Ou dòmi pi byen, ou gen lapè, biznis ou grandi.</p>
-    <a class="btn btn-go" data-go href="https://app.pointofsales.fr/eseye">Peye epi louvri kès mwen jodi a</a>
-    <a class="demo" data-demo href="/demo/">Ou vle konnen si l bon pou ou anvan? Klike la pou itilize demo nou an</a></div>
-  <ul class="got">
+<section class="try"><div class="wrap">
+  <h2>Teste kès la</h2><p class="lead">Klike sou yon pwodwi, epi peze Espèces.</p>
+  <div class="hv-try"><div id="till" data-lang="kr" data-href="https://app.pointofsales.fr/eseye"><noscript><img src="/assets/ekran-kes-2.webp" width="1600" height="900" alt="Ekran kès BPRO POS"></noscript></div></div>
+  <div class="after" id="after" hidden role="status"><p>Se fasil konsa. Kounye a, fè l ak pwodwi pa w.</p><a class="btn btn-go " data-go href="https://app.pointofsales.fr/eseye">Peye epi louvri kès mwen jodi a <svg class="ar" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M3 10h13M11 4.5 16.5 10 11 15.5" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></div>
+</div></section>
+
+<section class="life"><div class="wrap">
+  <h2>Twa pwoblèm mwens, depi premye jou a</h2>
+  <div class="tri"><article class="cd"><div class="im"><img class="" src="/assets/ekran/tablo-bo-1.webp" width="1600" height="1000" loading="lazy" alt="Tablo bò: vant jodi a, vant mwa a, lajan kliyan dwe"></div><h3>Ou pa la? Gade telefòn ou.</h3><p>Vant jodi a, vant mwa a, pwodwi ki vann plis.</p></article><article class="cd"><div class="im"><img class="" src="/assets/ekran/o-kiyes-ki-dwe-1.webp" width="1600" height="1000" loading="lazy" alt="Lis kliyan ki dwe ak montan yo dwe"></div><h3>Yon kliyan dwe ou? Li ekri.</h3><p>Non l, sa l te peye, sa ki rete.</p></article><article class="cd"><div class="im"><img class="r" src="/assets/ekran/san-entenet-1.webp" width="1600" height="1000" loading="lazy" alt="Kès la ap mache san entènèt"></div><h3>Entènèt la koupe? Ou vann kanmenm.</h3><p>Vant yo rete sou aparèy la.</p></article></div>
+</div></section>
+
+<section class="bye"><h2>Bay kaye a kanpo</h2>
+  <div class="mq "><ul><li><s>Kaye kredi</s><p>Chak kliyan gen kont pa l.</p></li><li><s>Kalkilatris</s><p>Kès la fè total la ak monnen an.</p></li><li><s>Kanè resi</s><p>Resi a soti ak non biznis ou.</p></li></ul><ul aria-hidden="true"><li><s>Kaye kredi</s><p>Chak kliyan gen kont pa l.</p></li><li><s>Kalkilatris</s><p>Kès la fè total la ak monnen an.</p></li><li><s>Kanè resi</s><p>Resi a soti ak non biznis ou.</p></li></ul></div><div class="mq b"><ul><li><s>Konte vant chak swa</s><p>Rapò jounen an deja pare.</p></li><li><s>Rele anplwaye pou mande chif</s><p>Chif yo sou telefòn ou.</p></li><li><s>Achte machandiz pa devinèt</s><p>Ou wè sa ki manke.</p></li></ul><ul aria-hidden="true"><li><s>Konte vant chak swa</s><p>Rapò jounen an deja pare.</p></li><li><s>Rele anplwaye pou mande chif</s><p>Chif yo sou telefòn ou.</p></li><li><s>Achte machandiz pa devinèt</s><p>Ou wè sa ki manke.</p></li></ul></div>
+</section>
+
+<section class="run"><div class="wrap">
+  <h2>BPRO fè travay la pou ou</h2>
+  <div class="stk"><article class="sk" style="--i:0"><div><h3>Ekri chak vant</h3><p>Ou pa la? Ou wè vant yo sou telefòn ou kanmenm.</p></div><div class="pn"><div class="r h"><span>Vant jodi a</span><b>Goud</b></div><div class="r "><span>Kach</span><b>11,200</b></div><div class="r "><span>Lòt peman</span><b>4,250</b></div><div class="r "><span>Kredi</span><b>3,000</b></div><div class="r tot"><span>Total</span><b>18,450</b></div></div></article><article class="sk" style="--i:1"><div><h3>Desann stock la poukont li</h3><p>Ou wè sa ki rete, ak sa ki prèske fini.</p></div><div class="pn"><div class="r h"><span>Pwodwi</span><b>Rete</b></div><div class="r "><span>Diri Bon Gou 5 liv</span><b>234</b></div><div class="r "><span>Sik 2 liv</span><b>373</b></div><div class="r "><span>Lwil Mazola 1 lit</span><b>12 <i>Prèske fini</i></b></div><div class="r "><span>Lèt Carnation</span><b>0 <i class="no">Fini</i></b></div></div></article><article class="sk" style="--i:2"><div><h3>Sonje ki moun ki dwe ou</h3><p>Sa l te pran, sa l te peye, sa ki rete. Pa gen diskisyon.</p></div><div class="pn"><div class="ppl"><div><em>MJ</em><p><b>Madan Jozèf</b>Dwe 1,500 goud</p></div><div><em>W</em><p><b>Wilson</b>Dwe 850 goud</p></div><div><em>MA</em><p><b>Mari</b>Dwe 650 goud</p></div><div class="sum"><p><b>3,000 goud</b>Total kredi deyò</p></div></div></div></article><article class="sk" style="--i:3"><div><h3>Fè kontablite a pou ou</h3><p>Vant, depans ak pwofi. Rapò a pare chak swa.</p></div><div class="pn"><div class="r h"><span>Jounen an</span><b>Goud</b></div><div class="r "><span>Vant</span><b>18,450</b></div><div class="r "><span>Machandiz ou te achte</span><b>−12,900</b></div><div class="r "><span>Depans</span><b>−2,300</b></div><div class="r tot"><span>Pwofi</span><b>3,250</b></div></div></article><article class="sk" style="--i:4"><div><h3>Vann menm lè entènèt la koupe</h3><p>Lè li tounen, vant yo monte poukont yo.</p></div><div class="pn"><div class="chat"><p>Entènèt la koupe.</p><p>3 kliyan ap tann nan liy.</p><p class="me">Kès la kontinye vann.<span>✓ 3 vant monte lè entènèt la tounen</span></p></div></div></article></div>
+  <p class="eg">Chif ak non nan kat sa yo se egzanp.</p>
+</div></section>
+
+<section class="trade" id="biznis"><div class="wrap">
+  <h2>Kès la pare pou metye ou</h2>
+  <div class="box trade-g">
+    <div><p class="res" id="res" aria-live="polite">Konnen sou ki pwodwi ou fè pwofi.</p>
+      <fieldset class="pick" id="pick"><legend class="sr">Tip biznis</legend></fieldset>
+      <a class="demo" data-demo href="https://demo.pointofsales.fr/demo/boutique" target="_blank" rel="noopener">Ou vle wè l anvan? Louvri demo a</a></div>
+    <div><div class="scr"><img id="shot" src="/assets/demo/boutique.jpg" width="1088" height="680" loading="lazy" alt="Tablo bò BPRO POS pou boutik, ak done egzanp"></div>
+      <p class="cap"><b><span id="tn">Boutik</span>: <span id="tp">15,000</span> goud pa ane</b> Ekran ak done egzanp</p></div>
+  </div>
+</div></section>
+
+<section class="nums"><div class="wrap">
+  <h2>Yon sèl peman.<br>Tout ane a.</h2>
+  <div class="tri">
+    <article class="cd n"><strong><span class="pd">41</span> goud</strong><svg class="art" viewBox="0 0 300 220" aria-hidden="true"><ellipse cx="150" cy="190" rx="104" ry="24"/><ellipse cx="150" cy="179" rx="104" ry="24"/><ellipse cx="150" cy="168" rx="104" ry="24"/><ellipse cx="150" cy="157" rx="104" ry="24"/><ellipse cx="150" cy="146" rx="104" ry="24"/><ellipse cx="150" cy="135" rx="104" ry="24"/><ellipse cx="150" cy="124" rx="104" ry="24"/><ellipse cx="150" cy="113" rx="104" ry="24"/><ellipse cx="150" cy="102" rx="104" ry="24"/><ellipse cx="150" cy="91" rx="104" ry="24"/><ellipse cx="150" cy="80" rx="104" ry="24"/><ellipse cx="150" cy="69" rx="104" ry="24"/><text x="150" y="77" class="t">G</text></svg><p>pa jou. Ou dòmi pi byen, ou gen lapè, biznis ou grandi.</p></article>
+    <article class="cd n"><strong>5 moun</strong><svg class="art" viewBox="0 0 300 220" aria-hidden="true"><g transform="translate(30 60)"><circle cx="16" cy="16" r="15"/><path d="M-6.0 48h44.0"/><path d="M-4.8 57h41.6"/><path d="M-3.6 66h39.2"/><path d="M-2.4 75h36.8"/><path d="M-1.2 84h34.4"/><path d="M0.0 93h32.0"/><path d="M1.2 102h29.6"/><path d="M2.4 111h27.2"/><path d="M3.6 120h24.8"/><path d="M4.8 129h22.4"/><path d="M6.0 138h20.0"/></g><g transform="translate(82 60)"><circle cx="16" cy="16" r="15"/><path d="M-6.0 48h44.0"/><path d="M-4.8 57h41.6"/><path d="M-3.6 66h39.2"/><path d="M-2.4 75h36.8"/><path d="M-1.2 84h34.4"/><path d="M0.0 93h32.0"/><path d="M1.2 102h29.6"/><path d="M2.4 111h27.2"/><path d="M3.6 120h24.8"/><path d="M4.8 129h22.4"/><path d="M6.0 138h20.0"/></g><g transform="translate(134 60)"><circle cx="16" cy="16" r="15"/><path d="M-6.0 48h44.0"/><path d="M-4.8 57h41.6"/><path d="M-3.6 66h39.2"/><path d="M-2.4 75h36.8"/><path d="M-1.2 84h34.4"/><path d="M0.0 93h32.0"/><path d="M1.2 102h29.6"/><path d="M2.4 111h27.2"/><path d="M3.6 120h24.8"/><path d="M4.8 129h22.4"/><path d="M6.0 138h20.0"/></g><g transform="translate(186 60)"><circle cx="16" cy="16" r="15"/><path d="M-6.0 48h44.0"/><path d="M-4.8 57h41.6"/><path d="M-3.6 66h39.2"/><path d="M-2.4 75h36.8"/><path d="M-1.2 84h34.4"/><path d="M0.0 93h32.0"/><path d="M1.2 102h29.6"/><path d="M2.4 111h27.2"/><path d="M3.6 120h24.8"/><path d="M4.8 129h22.4"/><path d="M6.0 138h20.0"/></g><g transform="translate(238 60)"><circle cx="16" cy="16" r="15"/><path d="M-6.0 48h44.0"/><path d="M-4.8 57h41.6"/><path d="M-3.6 66h39.2"/><path d="M-2.4 75h36.8"/><path d="M-1.2 84h34.4"/><path d="M0.0 93h32.0"/><path d="M1.2 102h29.6"/><path d="M2.4 111h27.2"/><path d="M3.6 120h24.8"/><path d="M4.8 129h22.4"/><path d="M6.0 138h20.0"/></g></svg><p>ka travay ladan l nan yon lokal. Chak moun ak kont pa l.</p></article>
+    <article class="cd n"><strong>3 etap</strong><svg class="art" viewBox="0 0 300 220" aria-hidden="true"><rect x="26" y="150" width="80" height="56"/><path d="M26 158h80"/><path d="M26 166h80"/><path d="M26 174h80"/><path d="M26 182h80"/><path d="M26 190h80"/><path d="M26 198h80"/><path d="M26 206h80"/><rect x="110" y="100" width="80" height="106"/><path d="M110 108h80"/><path d="M110 116h80"/><path d="M110 124h80"/><path d="M110 132h80"/><path d="M110 140h80"/><path d="M110 148h80"/><path d="M110 156h80"/><path d="M110 164h80"/><path d="M110 172h80"/><path d="M110 180h80"/><path d="M110 188h80"/><path d="M110 196h80"/><path d="M110 204h80"/><rect x="194" y="50" width="80" height="156"/><path d="M194 58h80"/><path d="M194 66h80"/><path d="M194 74h80"/><path d="M194 82h80"/><path d="M194 90h80"/><path d="M194 98h80"/><path d="M194 106h80"/><path d="M194 114h80"/><path d="M194 122h80"/><path d="M194 130h80"/><path d="M194 138h80"/><path d="M194 146h80"/><path d="M194 154h80"/><path d="M194 162h80"/><path d="M194 170h80"/><path d="M194 178h80"/><path d="M194 186h80"/><path d="M194 194h80"/><path d="M194 202h80"/></svg><p>pou louvri kès ou, dirèk sou telefòn ou.</p></article>
+  </div>
+</div></section>
+
+<section class="cost" id="pri"><div class="wrap">
+  <h2>Ou ka tann.<br>Men tann koute kòb.</h2>
+  <div class="box">
+    <div class="ln"><label for="sl">Konbyen kredi ou bliye chak mwa?</label><span>Glise bar la</span></div>
+    <output class="big" id="so" for="sl">1,500 goud</output>
+    <input type="range" id="sl" min="250" max="5000" step="250" value="1500">
+    <div class="tiles"><div><span>Ou pèdi chak ane</span><b id="s1">18,000 goud</b></div><div><span>BPRO pou yon ane</span><b><span class="pr" id="dp">15,000</span> goud</b></div><div class="g"><span>Kòb sa a te ka peye</span><b><i id="cd">439</i> jou BPRO</b></div></div>
+  </div>
+  <div class="box inc"><h3>Men sa ou jwenn</h3><ul class="got">
     <li><b>Vant ou.</b> Konbyen ki antre, chak jou.</li>
     <li><b>Stock ou.</b> Sa ki rete, sa ki prèske fini.</li>
     <li><b>Kredi ou.</b> Kiyès ki dwe ou, ak konbyen.</li>
     <li><b>Depans ak pwofi ou.</b> Kontablite a ladan l.</li>
     <li><b>5 itilizatè.</b> Pou yon lokal. Chak moun ak kont pa l.</li>
     <li><b>Fòmasyon ak sipò.</b> Nou montre w kijan pou sèvi avè l.</li>
-  </ul>
-</div></section>
-
-<section class="trade" id="biznis"><div class="wrap">
-  <h2>Ki biznis ou genyen?</h2>
-  <p class="lead">Chwazi l. Kès la ap pare pou li.</p>
-  <div class="trade-g">
-    <fieldset class="pick" id="pick" aria-label="Tip biznis"></fieldset>
-    <div>
-      <p class="res" id="res" aria-live="polite">Konnen sou ki pwodwi ou fè pwofi.</p>
-      <div class="scr"><img id="shot" src="/assets/demo/boutique.jpg" width="1088" height="680" alt="Tablo bò BPRO POS pou yon boutik, ak done egzanp"></div>
-      <div class="scr-b"><p><span id="tn">Boutik</span>: <span id="tp">15,000</span> goud pa ane<small>Ekran ak done egzanp</small></p><a class="btn btn-go" data-go href="https://app.pointofsales.fr/eseye">Peye epi louvri kès mwen jodi a</a></div>
-      <a class="demo" data-demo id="demo" href="https://demo.pointofsales.fr/demo/boutique" target="_blank" rel="noopener">Ou vle wè l anvan? Louvri demo a</a>
-    </div>
-  </div>
+  </ul></div>
+  <p class="mid"><a class="btn btn-go " data-go href="https://app.pointofsales.fr/eseye">Peye epi louvri kès mwen jodi a <svg class="ar" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M3 10h13M11 4.5 16.5 10 11 15.5" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></p>
 </div></section>
 
 <section class="pay" id="peye"><div class="wrap">
@@ -74,7 +101,7 @@
     <li><b>2. Chwazi biznis ou</b>BPRO prepare kès la pou metye ou.</li>
     <li><b>3. Peye</b>Klike sou jan ou vle peye a. Men tout etap yo.</li>
   </ol>
-  <div class="ways" role="tablist" aria-label="Metòd peman">
+  <div class="box"><div class="ways" role="tablist" aria-label="Metòd peman">
     <button type="button" role="tab" id="t-nat" aria-controls="p-nat" aria-selected="true">NatCash<small>Ak telefòn ou, an goud</small></button>
     <button type="button" role="tab" id="t-kat" aria-controls="p-kat" aria-selected="false" tabindex="-1">Kat debi oswa kredi<small>Visa, Mastercard</small></button>
     <button type="button" role="tab" id="t-kod" aria-controls="p-kod" aria-selected="false" tabindex="-1">Kòd aktivasyon<small>Ou achte l nan men yon vandè</small></button>
@@ -85,15 +112,15 @@
       <div class="pane" role="tabpanel" id="p-nat" aria-labelledby="t-nat"><h3>Peye ak NatCash</h3>
         <ol class="stp"><li><span>Tcheke kont NatCash ou. Fòk gen <b><span class="pr">15,000</span> goud</b> ladan l pou plan START la.</span></li><li><span>Nan etap 3 a, peze bouton <b>NatCash</b> la.</span></li><li><span>Paj peman an louvri. Fè sa l mande w, epi konfime.</span></li><li><span>Ou tounen sou BPRO. Lè ou wè <b>« Paiement confirmé »</b>, peze <b>« Ouvrir ma caisse »</b>.</span></li></ol>
         <p class="tip">Si paj la ap tann konfimasyon, pa peye yon dezyèm fwa. Rete sou paj la, l ap chanje poukont li.</p>
-        <a class="btn btn-go" data-go href="https://app.pointofsales.fr/eseye">Peye epi louvri kès mwen jodi a</a></div>
+        <a class="btn btn-go" data-go href="https://app.pointofsales.fr/eseye">Peye epi louvri kès mwen jodi a <svg class="ar" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M3 10h13M11 4.5 16.5 10 11 15.5" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></div>
       <div class="pane" role="tabpanel" id="p-kat" aria-labelledby="t-kat" hidden><h3>Peye ak kat debi oswa kredi</h3>
         <ol class="stp"><li><span>Pran yon kat <b>Visa</b> oswa <b>Mastercard</b> ki ka peye sou entènèt.</span></li><li><span>Nan etap 3 a, desann sou <b>« Payer par carte »</b>. Montan an dola ekri sou bouton an.</span></li><li><span>Antre nimewo kat la, dat li fini an, ak kòd ki nan do l la. Konfime.</span></li><li><span>Peman an pase, kont ou louvri touswit.</span></li></ol>
         <p class="tip">Si kat la refize, bank ou ka bloke peman an dola oswa peman sou entènèt. Rele bank lan, oswa peye ak NatCash.</p>
-        <a class="btn btn-go" data-go href="https://app.pointofsales.fr/eseye">Peye epi louvri kès mwen jodi a</a></div>
+        <a class="btn btn-go" data-go href="https://app.pointofsales.fr/eseye">Peye epi louvri kès mwen jodi a <svg class="ar" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M3 10h13M11 4.5 16.5 10 11 15.5" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></div>
       <div class="pane" role="tabpanel" id="p-kod" aria-labelledby="t-kod" hidden><h3>Itilize yon kòd aktivasyon</h3>
         <ol class="stp"><li><span>Achte kòd la nan men yon vandè BPRO. Si ou pa konnen youn, rele <b>4383 0148</b>.</span></li><li><span>Nan etap 3 a, desann sou <b>« Payer avec un code d'activation »</b>.</span></li><li><span>Tape kòd la jan li ye a, egzanp <b>STA-XXXX-XXXX-XXXX</b>.</span></li><li><span>Peze <b>« Activer avec mon code »</b>. Kès ou louvri.</span></li></ol>
         <p class="tip">Yon kòd sèvi yon sèl fwa. Pa voye l bay lòt moun.</p>
-        <a class="btn btn-go" data-go href="https://app.pointofsales.fr/eseye">Aktive kès mwen</a></div>
+        <a class="btn btn-go" data-go href="https://app.pointofsales.fr/eseye">Aktive kès mwen <svg class="ar" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M3 10h13M11 4.5 16.5 10 11 15.5" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></div>
       <div class="pane" role="tabpanel" id="p-lot" aria-labelledby="t-lot" hidden><h3>MonCash, labank oswa yon lòt jan</h3>
         <ol class="stp"><li><span>Rele oswa ekri nou sou WhatsApp nan <b>4383 0148</b>.</span></li><li><span>Di nou ki biznis ou genyen ak kijan ou vle peye.</span></li><li><span>N ap di w si metòd la disponib ak sa pou ou fè. Pa voye lajan anvan nou reponn ou.</span></li></ol>
         <a class="btn btn-go" href="tel:+50943830148">Rele 4383 0148</a><a class="btn btn-l" href="https://wa.me/50943830148?text=Bonjou%2C%20mwen%20vle%20peye%20BPRO%20POS%20ak%20yon%20l%C3%B2t%20met%C3%B2d%20peman." target="_blank" rel="noopener">Ekri sou WhatsApp</a></div>
@@ -107,45 +134,8 @@
       <div class="ph-c off" data-m="lot"><p>Une question ? <b>WhatsApp +509 4383 0148</b></p></div>
     </div></div><p class="ph-n">Egzanp etap 3 a. Paj enskripsyon an ekri an franse.</p></div>
   </div>
-</div></section>
+</div></div></section>
 
-<section class="life"><div class="wrap">
-  <h2>Twa pwoblèm mwens, depi premye jou a.</h2>
-  <div class="life-r">
-    <div class="scr"><img src="/assets/ekran/tablo-bo-1.webp" width="1600" height="1000" loading="lazy" alt="Tablo bò: vant jodi a, vant mwa a, lajan kliyan dwe"></div>
-    <div><h3>Ou pa la? Gade telefòn ou.</h3><p>Vant jodi a, vant mwa a, pwodwi ki vann plis. Ou wè yo kote ou ye a.</p></div>
-  </div>
-  <div class="life-r">
-    <div class="scr"><img src="/assets/ekran/o-kiyes-ki-dwe-1.webp" width="1600" height="1000" loading="lazy" alt="Lis kliyan ki dwe ak montan yo dwe"></div>
-    <div><h3>Yon kliyan dwe ou? Li ekri.</h3><p>Sa l te pran, sa l te peye, sa ki rete. Pa gen diskisyon.</p></div>
-  </div>
-  <div class="life-r">
-    <div class="scr"><img src="/assets/ekran/san-entenet-1.webp" width="1600" height="1000" loading="lazy" class="r" alt="Kès la ap mache san entènèt, vant yo rete sou aparèy la"></div>
-    <div><h3>Entènèt la koupe? Ou vann kanmenm.</h3><p>Lè li tounen, vant yo monte poukont yo.</p></div>
-  </div>
-</div></section>
-
-<section class="bye"><div class="wrap">
-  <h2>Bay kaye a kanpo.</h2>
-  <ul>
-    <li><s>Kaye kredi</s><p>Chak kliyan gen kont pa l.</p></li>
-    <li><s>Kalkilatris</s><p>Kès la fè total la ak monnen an.</p></li>
-    <li><s>Kanè resi</s><p>Resi a soti ak non biznis ou.</p></li>
-    <li><s>Konte vant chak swa</s><p>Rapò jounen an deja pare.</p></li>
-    <li><s>Rele anplwaye pou mande chif</s><p>Chif yo sou telefòn ou.</p></li>
-    <li><s>Achte machandiz pa devinèt</s><p>Ou wè sa ki manke.</p></li>
-  </ul>
-</div></section>
-
-<section class="loss"><div class="wrap">
-  <h2>Ou ka tann. Men tann koute kòb.</h2>
-  <div class="loss-g">
-    <div><h3>Si ou tann</h3><ul><li>Kredi ou bliye.</li><li>Machandiz ki manke, ou pa konnen depi kilè.</li><li>Pwodwi ki ekspire sou etajè a.</li><li>Menm kaye a demen maten.</li></ul></div>
-    <div class="yes"><h3>Si ou kòmanse jodi a</h3><ul><li>Chak kredi ekri.</li><li>Chak vant desann stock la.</li><li>Dat ekspirasyon yo devan je ou.</li><li>Premye rapò ou aswè a.</li></ul></div>
-  </div>
-  <p class="cost">Yon sèl kredi 500 goud ou bliye, se <b><span id="cd">12</span> jou</b> BPRO ou te ka peye.</p>
-  <a class="btn btn-go" data-go href="https://app.pointofsales.fr/eseye">Peye epi louvri kès mwen jodi a</a>
-</div></section>
 
 <section class="faq"><div class="wrap">
   <h2>Kesyon ou ka genyen</h2>
@@ -156,19 +146,20 @@
   <details><summary>Mwen pa fò nan zafè òdinatè.</summary><p>Rele 4383 0148. N ap gide w pandan w ap kreye kont lan.</p></details>
 </div></section>
 
-<section class="end"><div class="wrap end-g">
-  <div class="end-t"><h2>Pou <span class="pd">41</span> goud pa jou, kòmanse jodi a.</h2>
-    <a class="btn btn-go" data-go href="https://app.pointofsales.fr/eseye">Peye epi louvri kès mwen jodi a</a>
-    <p class="end-c">Ou bezwen yon moun? <a href="tel:+50943830148">Rele 4383 0148</a></p></div>
-  <img src="/assets/ekran-tel-2.webp" width="540" height="1080" loading="lazy" alt="Kès BPRO POS sou yon telefòn">
+
+<section class="end"><div class="wrap">
+  <h2>Pou <span class="pd">41</span> goud pa jou,<br>kòmanse jodi a</h2>
+  <p class="mid"><a class="btn btn-go " data-go href="https://app.pointofsales.fr/eseye">Peye epi louvri kès mwen jodi a <svg class="ar" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M3 10h13M11 4.5 16.5 10 11 15.5" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></p>
+  <p class="end-c">Ou bezwen yon moun? <a href="tel:+50943830148">Rele 4383 0148</a></p>
 </div></section>
 </main>
 <footer class="foot"><div class="wrap"><span>© 2026 Point of sales · BPRO POS</span><span><a href="mailto:support@pointofsales.fr">support@pointofsales.fr</a></span><span><a href="https://app.pointofsales.fr/conditions-generales">Kondisyon</a> · <a href="https://app.pointofsales.fr/politique-de-confidentialite">Konfidansyalite</a></span></div></footer>
+<a class="wa" href="https://wa.me/50943830148?text=Bonjou%2C%20mwen%20gen%20yon%20kesyon%20sou%20BPRO%20POS." target="_blank" rel="noopener" aria-label="Ekri nou sou WhatsApp"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-11.7 7.1L4 20l1.4-4.2A8 8 0 1 1 20 11.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></a>
 <div class="bar" id="bar"><a class="btn btn-go" data-go href="https://app.pointofsales.fr/eseye">Peye epi louvri kès mwen jodi a</a></div>
 <dialog class="bye-d" id="exit" aria-labelledby="exT"><h2 id="exT">Ou pral san w pa teste l?</h2><p>Fè yon ti vant sou kès la, oswa louvri demo a. Ou pa peye anyen pou gade.</p><a class="btn btn-go" data-go href="https://app.pointofsales.fr/eseye">Peye epi louvri kès mwen jodi a</a><a class="demo" data-demo href="/demo/">M ap gade demo a anvan</a><button type="button" class="no" id="exNo">Fèmen mesaj la</button></dialog>
 <script>window.BPRO_WA={"title": "Anvan nou pale sou WhatsApp", "sub": "Ranpli enfòmasyon sa yo pou nou ka ede w pi vit.", "name": "Non ak siyati", "biz": "Non biznis la", "type": "Tip biznis", "type0": "Chwazi…", "size": "Gwosè konpayi an", "email": "Imèl", "tel": "Telefòn / WhatsApp", "go": "Louvri WhatsApp", "close": "Fèmen", "bad": "Ranpli tout chan yo kòrèkteman.", "other": "Lòt", "types": ["Boutik ak market", "Famasi", "Quincaillerie", "Auto parts", "Restoran", "Barbershop ak salon", "Gym", "Magazen rad ak tenis", "Garaj ak repair shop", "Fabrikasyon", "Patisri", "Depo ak distribitè", "Klinik", "Lekòl", "Lòt"], "sizes": ["1 a 5 anplwaye", "6 a 20 anplwaye", "21 a 50 anplwaye", "51 a 250 anplwaye", "Plis pase 250 anplwaye"]};</script>
 <script src="/site.js"></script>
 <script src="/home-till.js?v=1226u"></script>
-<script src="/eseye-kounya/page.js?v=1230m"></script>
+<script src="/eseye-kounya/page.js?v=1231d"></script>
 </body>
 </html>
